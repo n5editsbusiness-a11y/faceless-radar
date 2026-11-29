@@ -1,14 +1,14 @@
 {
- "date": "2026-11-28",
- "headline": "legal-explainers rises 85 to 93; side-hustles breakout rate falls to 58%",
+ "date": "2026-11-29",
+ "headline": "travel-guides falls 80 to 75; history-documentary breakout rate rises to 76%",
  "paragraphs": [
-  "Biggest score move since yesterday: legal-explainers rose from 85 to 93 (breakout rate 56% to 63%; typical best outlier 6.1x to 7.8x). disasters went from 78 to 80; business-case-studies and medieval-history each fell 2 points. personal-finance held at 92, the top score.",
-  "side-hustles kept its score of 87, but its breakout rate fell from 69% to 58%. In legal-explainers 8 of the top 12 videos come from Logic vs. Liability (1,790 subscribers). In tax-strategy 4 of the top 12 are election or ballot-proposition explainers, not tax topics.",
-  "Notable outliers: FibreandMatrix at 2,561.2x (4,542,216 views, 3,160 subscribers) and a new EverythingXplained Short at 1,064.9x (69,753 views, 2,750 subscribers). No niches added: this week's trend pages name only formats already tracked. Thumbnails not viewable; titles only."
+  "Biggest score move since yesterday: travel-guides fell from 80 to 75 (breakout rate 43% to 38%, typical best outlier 3.4x to 3.3x). Smaller moves: faceless-channel-growth 86 to 84, no-code-automation 87 to 85, cybersecurity-tips 64 to 62, prediction-markets-explained 73 to 75.",
+  "history-documentary's breakout rate rose from 65% to 76% while its typical best outlier fell from 13.1x to 9.7x. military-ww2's typical best outlier fell from 28.4x to 20.1x, and kids-songs-lullabies from 20.2x to 14.6x. Both scores held.",
+  "New outliers: Sleepy Star at 754x (266,914 views, 9,650 subscribers) and Swekind at 206.6x (5,920,135 views, 75,900 subscribers). Added niches: pet-care-guides and food-explainers, from trend pages (unaudited). Titles only; thumbnails not viewable."
  ],
  "watch": [
-  "legal-explainers",
-  "side-hustles",
-  "tax-strategy"
+  "travel-guides",
+  "history-documentary",
+  "ai-tools"
  ]
 }

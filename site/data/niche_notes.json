@@ -40,14 +40,14 @@
   "updatedOn": "2026-11-18"
  },
  "military-ww2": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 87 (unchanged); typical best outlier 22.5x (19.1x yesterday); 72% of 40 channels have a 5x video (69%), 63% are small. 8 of the top 12 titles name Germany or Germans; WWII Desk (6,730 subscribers) holds 4 of the top 12.",
+  "summary": "Titles only; thumbnails could not be viewed today. Score 87 (unchanged); typical best outlier 20.1x (28.4x yesterday); 72% of 40 channels have a 5x video (69%). 9 of the top 12 titles name Germany, Germans, Hitler or Göring; WWII Desk (6,730 subscribers) holds 4.",
   "titlePatterns": [
-   "\"Why Germans Feared <army> — But Not <army>\", e.g. \"Why Germans Feared American Troops — But Not the British\"",
-   "\"They Asked <Nazi leader> <question>. He Was Astonished.\", e.g. \"They Asked Göring Why Germany Attacked America. He Was Astonished.\"",
-   "\"German POWs <were ordered or invited to> <event>. <reaction>\", e.g. \"German POWs in America Were Ordered to Watch One Film. 1,000 Burned Their Uniforms.\"",
-   "\"We Watched <event> <twist>\", e.g. \"We Watched the USS Arizona Explosion Film Backwards\""
+   "\"Why Germans Feared <army> — But Not <army>\", e.g. \"Why Germans Feared American Troops — But Not the British\" (5,330.9x)",
+   "\"They Asked <leader> <question>. He Was Astonished.\", e.g. \"They Asked Göring Why Germany Attacked America. He Was Astonished.\" (1,308x)",
+   "\"German POWs <event>. <reaction>\", e.g. \"German POWs Were Invited to a Thanksgiving Feast. They Thought It Was a Joke.\" (311.8x)",
+   "\"What <country> Quietly Did With <number> <weapon>\", e.g. \"What Finland Quietly Did With the 159 German Fighters It Kept Flying Until 1954\" (790.8x)"
   ],
-  "updatedOn": "2026-11-18"
+  "updatedOn": "2026-11-29"
  },
  "animal-facts": {
   "summary": "Titles only; thumbnails could not be viewed today. 67% of 40 channels have a breakout, typical best outlier is 13x and 55% are small. 4 of the top 12 titles are Hindi or Urdu, so English-language demand may be thinner than it looks.",
@@ -328,14 +328,14 @@
   "updatedOn": "2026-11-27"
  },
  "kids-songs-lullabies": {
-  "summary": "Titles only; thumbnails could not be viewed today. 40 channels (37 yesterday), 84% have a 5x video, typical best outlier 24.7x (19.6x yesterday), score 83. 50% of channels are big. 2 of the top 12 are Shorts; 2 are labelled Hindi rhymes.",
+  "summary": "Titles only; thumbnails could not be viewed today. Score 82 (unchanged); 82% of 40 channels have a 5x video (84% yesterday), typical best outlier 14.6x (20.2x); 53% of channels are big. 11 of the top 12 are long videos, median 5.9 minutes; 3 titles are labelled Hindi rhymes.",
   "titlePatterns": [
-   "\"<Song> | <other song names> | Nursery Rhymes & Kids Songs\", e.g. \"Baby Buffalo Cart Song | Wheels On The Bus | Old Macdonald\"",
-   "\"<Character> <problem>! | <adventure title>\", e.g. \"Baby Hippo Is Sick! | Rescue the Sunshine Adventure\"",
-   "Same song title on two channels: \"Dudi Dudi Dam Dam Dance | Dodi Dodi Dum Dum Kids Dance\" (Chiku Rhymes 800.3x, Anaya Rhymes 267.4x)",
-   "Everyday routine or very short title, e.g. \"My First Mealtime Routine: Wash, Eat, Tidy Up\", \"Zombie Toy | Kids Songs | Swekind\""
+   "\"<Scene> | <classic song> | Funny Kids Songs & Cartoon\", e.g. \"Be Careful On The Bus | Wheels on the Bus Safety Song | Police Chase | Funny Kids Songs & Cartoon\" (10,157.9x)",
+   "\"<Concept> Song | Learn <topic> | Kids Songs and Nursery Rhymes\", e.g. \"Colorful Finger Family Song | Learn Every Color | ...\" (2,469.2x)",
+   "\"<Lesson> Song (<hard feeling>) + <second song> | Nursery Rhymes & Kids Songs\", e.g. \"It's Mine Song (Sharing is Hard) + My Little Star Sponge | ...\" (1,924.6x)",
+   "\"<Rhyme title in Latin and Devanagari> | Hindi Nursery Rhymes\", e.g. \"Kalu Madari Aaya | कालू मदारी आया | Hindi Nursery Rhymes Hindi Rhymes\" (205.7x)"
   ],
-  "updatedOn": "2026-11-20"
+  "updatedOn": "2026-11-29"
  },
  "fireplace-holiday-ambience": {
   "summary": "Titles only; thumbnails could not be viewed today. First day with data: 40 channels, 26% have a 5x video, typical best outlier 0x, score 49. 7 of the top 12 are jazz mixes from Sunday Jazz and Cozy Corner Jazz; the most-viewed (136,999) is a fireplace video.",
@@ -477,13 +477,14 @@
   "updatedOn": "2026-11-26"
  },
  "travel-guides": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 80 (83 yesterday), 39 channels; 43% have a 5x video (47%), typical best outlier 3.3x (3.1x). 9 of the top 12 titles use Bengali, Urdu or Hindi script, so English demand looks thin. 1 of the 12 is an off-topic k-drama Short.",
+  "summary": "Titles only; thumbnails could not be viewed today. Score 75 (80 yesterday), the largest drop of any niche; 38% of 40 channels have a 5x video (43%), typical best outlier 3.3x (3.4x). 8 of the top 12 titles use Bengali, Urdu or Hindi script.",
   "titlePatterns": [
-   "\"<Bengali hook> | <Country> Travel Documentary\", e.g. \"... | Iran Travel Documentary\" (Story Unfold, 149.2x)",
-   "\"<Place> 1 Day Tour Plan | Complete Travel Guide in Budget #Shorts\", e.g. \"Haridwar 1 Day Tour Plan 🚩 | Complete Travel Guide in Budget 🙏 #Shorts\"",
-   "\"<Place> <Hindi phrase> ₹<price> | Complete <place> Tour by Bus\", e.g. \"Mumbai Darshan ... ₹40 ... | Complete Mumbai Tour by Bus | Coastal Road Tour\""
+   "\"<Country> Citizenship 2026 | <channel>\" after a Bengali hook, e.g. \"Kiribati Citizenship 2026 | Documentary Border\" (187.3x); 3 of the top 12 are Documentary Border visa or citizenship titles",
+   "\"<Bengali hook> | <Country> Travel Documentary\", e.g. \"Iran Travel Documentary\" (Story Unfold, 123.7x)",
+   "\"<Country> Documentary in Urdu | History, Culture & Travel\", e.g. Mauritania (182.2x)",
+   "\"<Place> in 1 Day | 10 Best Places to Visit! #shorts\", e.g. \"Ahmedabad in 1 Day\" (70.2x)"
   ],
-  "updatedOn": "2026-11-22"
+  "updatedOn": "2026-11-29"
  },
  "unsolved-mysteries": {
   "summary": "Titles only; thumbnails could not be viewed today. Score 83 (85 yesterday); 47% of 39 channels have a 5x video (53%); typical best outlier 4.7x (5.1x). 9 of the top 12 are in Hindi or Sinhala; only 2 are English mystery titles, both from The Unsolved Files (441 subscribers).",
@@ -540,5 +541,25 @@
    "<Account type> Complete Guide: How to Save Tax, e.g. \"HUF Complete Guide: How to Save Tax, Invest & Build Family Wealth\""
   ],
   "updatedOn": "2026-11-28"
+ },
+ "history-documentary": {
+  "summary": "Titles only; thumbnails could not be viewed today. Score 82 (unchanged); 76% of 39 channels have a 5x video (65% yesterday), typical best outlier 9.7x (13.1x). Tareekh-kii-dastan (6,200 subscribers) holds 5 of the top 12; all 12 are long videos of 7 to 17 minutes.",
+  "titlePatterns": [
+   "\"Life <N> Years Ago in <country> | <question>\", e.g. \"Life 40 Years Ago in Pakistan | Why Were People So Close?\" (696.2x)",
+   "\"Why Did <actor> <surprising outcome>?\", e.g. \"Why Did Hitler Leave Switzerland and Sweden Alone?\" (524x)",
+   "\"<Old mystery> Was Reanalyzed by AI\", e.g. \"The Voynich Manuscript Was Reanalyzed by AI - Nobody Expected the Findings\" (378.8x)",
+   "\"<Event>, <year> | Full Documentary\", e.g. \"The Famine Britain Ignored — 1876, India's Darkest Chapter | Full Documentary\" (88.5x)"
+  ],
+  "updatedOn": "2026-11-29"
+ },
+ "ai-tools": {
+  "summary": "Titles only; thumbnails could not be viewed today. Score 88 (unchanged); 60% of 40 channels have a 5x video (68% yesterday), typical best outlier 8.9x (8.5x). 4 of the top 12 titles name Claude and 3 contain \"Make Money\". Futurepedia (775,000 subscribers) holds 3 of the 12.",
+  "titlePatterns": [
+   "\"<Tool> Makes <result> Easy Now\", e.g. \"Claude Makes 3D Animations Easy Now\" (47.8x)",
+   "\"The ONLY <tool> Tutorial You Need <year> - How To Use <tool> For Beginners\", e.g. the Grok Bot title (45x)",
+   "\"<Count> <things> You Don't Need To Pay For\", e.g. \"10 Professional Software You Don't Need To Pay For\" (38.1x)",
+   "Time-boxed build, e.g. \"Build Your First AI Agent in 10 Minutes — No Coding\" (33.6x)"
+  ],
+  "updatedOn": "2026-11-29"
  }
 }

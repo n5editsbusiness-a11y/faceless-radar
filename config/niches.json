@@ -433,5 +433,16 @@
     "description": "Narrated explainers on how cars work, car brand histories and why models fail, built from footage, diagrams and animation.",
     "queries": ["how car engines work", "car brand history", "why cars fail"],
     "rpm": {"low": 6, "high": 14, "sources": [{"label": "FluxNote", "url": "https://fluxnote.io/blog/faceless-youtube-niches-that-pay-2026"}], "note": "Single source (published May 2, 2026); it bases ranges on US-majority audiences and names no data source."}
+  },
+  {
+    "id": "pet-care-guides", "name": "Narrated pet care guides", "group": "Life and audio",
+    "description": "Narrated guides to dog and cat care, behavior and training, built from footage, slides and animation.",
+    "queries": ["dog training tips explained", "cat behavior explained", "pet care for beginners"],
+    "rpm": {"low": 5, "high": 12, "sources": [{"label": "OutlierKit", "url": "https://outlierkit.com/resources/articles/top-10-most-profitable-youtube-niches-in-2026/"}], "note": "Single source (updated September 27, 2026); it calls its figures internal estimates that are not audited, and labels the range RPM in its table but CPM in its summary."}
+  },
+  {
+    "id": "food-explainers", "name": "Food history and explainers", "group": "Science",
+    "description": "Narrated explainers on where dishes come from, how foods are made and why people eat what they eat, built from footage, maps and animation.",
+    "queries": ["food history explained", "origin of famous dishes", "how food is made explained"]
   }
 ]
