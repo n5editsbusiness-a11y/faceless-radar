@@ -238,30 +238,30 @@
     "rpm": null,
     "firstSeen": "2026-11-06",
     "metrics": {
-      "channels": 40,
+      "channels": 39,
       "opportunity": 85,
-      "breakoutRate": 0.61,
+      "breakoutRate": 0.6,
       "medianTopOutlier": 8.6,
-      "smallChannelShare": 0.4,
+      "smallChannelShare": 0.38,
       "bigChannelShare": 0.33,
       "newcomerRate": 0.7,
-      "uploadsPerWeek": 4.1,
+      "uploadsPerWeek": 4.3,
       "shortsShare": 0.48,
       "confidence": "high"
     },
     "topVideoIds": [
       "XgIo6SrSxS4",
       "PV1d9yoPhMU",
-      "uNaTvyrcwT4",
       "YqAiWBFwbpg",
       "5c81AORL5cI",
       "bbVbFGQqgoo",
       "4MHnH_z-WO0",
       "YPS4ag5a38E",
-      "o5usAoztado",
       "XeufRgSGH84",
       "dGr1Di2Gl9Q",
-      "xDSpd_dx28w"
+      "xDSpd_dx28w",
+      "U61rf_DmMYM",
+      "792HTqjzAJo"
     ]
   },
   {
@@ -327,27 +327,27 @@
     "metrics": {
       "channels": 40,
       "opportunity": 88,
-      "breakoutRate": 0.68,
-      "medianTopOutlier": 8.5,
+      "breakoutRate": 0.6,
+      "medianTopOutlier": 8.9,
       "smallChannelShare": 0.25,
       "bigChannelShare": 0.25,
       "newcomerRate": 1,
-      "uploadsPerWeek": 2.9,
+      "uploadsPerWeek": 2.8,
       "shortsShare": 0.24,
       "confidence": "high"
     },
     "topVideoIds": [
       "Ge1B-Ok1Pfk",
       "NCN4EIoFRQo",
-      "4z2i6UsQG1k",
       "ZxaMmG71g8c",
-      "prNgebOBzRY",
       "oQdkFPhqaGk",
       "q1IwR88mhaA",
       "V_1Vn2WfpEY",
       "-pp851qDmOY",
       "l7ZE9Tgel7Q",
       "1UNlNYyMR70",
+      "S5Y3Hp2P740",
+      "5-SDYLlGZFw",
       "7ReHiROdPbE"
     ]
   },
@@ -371,28 +371,28 @@
     "metrics": {
       "channels": 40,
       "opportunity": 51,
-      "breakoutRate": 0.69,
-      "medianTopOutlier": 9.9,
+      "breakoutRate": 0.75,
+      "medianTopOutlier": 12,
       "smallChannelShare": 0.13,
       "bigChannelShare": 0.68,
       "newcomerRate": 0,
       "uploadsPerWeek": 12.5,
-      "shortsShare": 0.45,
+      "shortsShare": 0.48,
       "confidence": "high"
     },
     "topVideoIds": [
       "g8bqbEV1Kic",
       "-lwYUqNVHaQ",
-      "K2PpwRf2_yE",
-      "rb4CTZjHCNg",
       "Jy3_Jrud-Qk",
       "wmVXAcKv1bY",
       "5--Q4m3ZcxY",
       "bmDxnpdYZU4",
+      "rb4CTZjHCNg",
       "lmKjlL2eiSE",
       "3-AXb1Tjmks",
       "pKFnFbjuyJs",
-      "po7KApN5F0c"
+      "po7KApN5F0c",
+      "GqpB1Bq3dYE"
     ]
   },
   {
@@ -420,22 +420,22 @@
       "smallChannelShare": 0.8,
       "bigChannelShare": 0.1,
       "newcomerRate": 0.08,
-      "uploadsPerWeek": 2.6,
+      "uploadsPerWeek": 2.3,
       "shortsShare": 0.41,
       "confidence": "high"
     },
     "topVideoIds": [
       "7Jf3lc4usZE",
-      "RUfR6Ti35Q0",
       "FPS7f19vOY8",
+      "RUfR6Ti35Q0",
       "GqHBzzLW96o",
       "Sq8Ejev2o1s",
-      "9WmaK_wBU2o",
       "LBiHsT_id58",
       "Iu6-3PymbK4",
       "_-pE_NnzYDs",
+      "9WmaK_wBU2o",
       "xID6kZlK7zk",
-      "OOL8MXoFAVA",
+      "BewVNqr1jRk",
       "6lgEGggpUt8"
     ]
   },
@@ -448,29 +448,29 @@
     "firstSeen": "2026-11-06",
     "metrics": {
       "channels": 40,
-      "opportunity": 86,
-      "breakoutRate": 0.49,
-      "medianTopOutlier": 4.8,
+      "opportunity": 84,
+      "breakoutRate": 0.46,
+      "medianTopOutlier": 4.6,
       "smallChannelShare": 0.4,
-      "bigChannelShare": 0.2,
+      "bigChannelShare": 0.23,
       "newcomerRate": 0.8,
-      "uploadsPerWeek": 2.2,
-      "shortsShare": 0.24,
+      "uploadsPerWeek": 2,
+      "shortsShare": 0.23,
       "confidence": "high"
     },
     "topVideoIds": [
-      "5KDsCvPUtw4",
       "s9stQXjITkI",
-      "yT53eOezlp4",
-      "XesxsL4Mhog",
+      "4rzjgpjuIjE",
       "_VJu1kID8Hc",
-      "gcLqOjsUvHA",
+      "yT53eOezlp4",
+      "IwJlPGNzfQY",
+      "XesxsL4Mhog",
       "4zkGXOH11I4",
       "Qhow9lytv10",
-      "l2X1DHSI7UE",
-      "I7qdo4kldj8",
+      "gcLqOjsUvHA",
       "DHQV-jbj1Jo",
-      "kJCPnN0FBX0"
+      "OYadBa06tao",
+      "PlTzFJnrBPQ"
     ]
   },
   {
@@ -482,13 +482,13 @@
     "firstSeen": "2026-11-06",
     "metrics": {
       "channels": 39,
-      "opportunity": 65,
-      "breakoutRate": 0.39,
+      "opportunity": 66,
+      "breakoutRate": 0.41,
       "medianTopOutlier": 0,
       "smallChannelShare": 0.87,
       "bigChannelShare": 0,
       "newcomerRate": 0.17,
-      "uploadsPerWeek": 1.8,
+      "uploadsPerWeek": 1,
       "shortsShare": 0.24,
       "confidence": "high"
     },
@@ -496,15 +496,15 @@
       "h6El6LbS8c8",
       "zf-z_KsPQuE",
       "Vhuq1i0BsTg",
-      "PvVfeer7O7g",
+      "tdGXU4xauq4",
       "UZdlTh9I3rE",
       "e0jv4zkqpe8",
-      "tdGXU4xauq4",
-      "GrnGZwCGMeM",
+      "PH_LFTdPprc",
       "xfuyRISOQ3I",
-      "GeZpfzwRL3A",
-      "htFUqv-OAlk",
-      "C4JzBvBf9Do"
+      "z-9pLPVLHAc",
+      "dzPneB-T2QU",
+      "GrnGZwCGMeM",
+      "PvVfeer7O7g"
     ]
   },
   {
@@ -526,9 +526,9 @@
     "firstSeen": "2026-11-08",
     "metrics": {
       "channels": 40,
-      "opportunity": 87,
-      "breakoutRate": 0.5,
-      "medianTopOutlier": 4.5,
+      "opportunity": 85,
+      "breakoutRate": 0.47,
+      "medianTopOutlier": 3.9,
       "smallChannelShare": 0.6,
       "bigChannelShare": 0.1,
       "newcomerRate": 0.33,
@@ -544,11 +544,11 @@
       "hGguYFncLUI",
       "r-DB7WQkwQM",
       "BWmDXMu9q6w",
-      "NTcrmpxz5oI",
       "HjEs7iLL7QU",
       "e9oWwfHKOfU",
       "TR0RU2pmMeA",
-      "pVVUHA4Y6Ww"
+      "pVVUHA4Y6Ww",
+      "etC7IS0k-Cc"
     ]
   },
   {
@@ -561,8 +561,8 @@
     "metrics": {
       "channels": 40,
       "opportunity": 84,
-      "breakoutRate": 0.66,
-      "medianTopOutlier": 12.9,
+      "breakoutRate": 0.71,
+      "medianTopOutlier": 11.9,
       "smallChannelShare": 0.18,
       "bigChannelShare": 0.43,
       "newcomerRate": 1,
@@ -582,7 +582,7 @@
       "22CcWAfeGLo",
       "KCsaMspA4SI",
       "4Sh2XBUGuvE",
-      "RQ_X0MW4NDs"
+      "r8FFGXCPjCc"
     ]
   },
   {
@@ -607,12 +607,12 @@
     },
     "firstSeen": "2026-11-06",
     "metrics": {
-      "channels": 40,
+      "channels": 39,
       "opportunity": 82,
-      "breakoutRate": 0.65,
-      "medianTopOutlier": 13.1,
-      "smallChannelShare": 0.4,
-      "bigChannelShare": 0.3,
+      "breakoutRate": 0.76,
+      "medianTopOutlier": 9.7,
+      "smallChannelShare": 0.38,
+      "bigChannelShare": 0.31,
       "newcomerRate": 1,
       "uploadsPerWeek": 2,
       "shortsShare": 0.28,
@@ -622,15 +622,15 @@
       "keiietlzXIY",
       "KjdBDk3T1ZU",
       "VVlfdGrHCIo",
-      "Gb8t4Wybxn0",
       "Q1cNb8kVdY8",
+      "Gb8t4Wybxn0",
       "3VhZX78cWZk",
+      "R9qib2GIEnc",
       "beNmCIz02tk",
       "IkPcdFGCo5g",
-      "fT7fAUt7oGA",
-      "R9qib2GIEnc",
       "EH8rYPDqUfM",
-      "vpYbtCu_65Y"
+      "xuApAxqWRi0",
+      "vRaUvlebMkA"
     ]
   },
   {
@@ -643,8 +643,8 @@
     "metrics": {
       "channels": 40,
       "opportunity": 88,
-      "breakoutRate": 0.67,
-      "medianTopOutlier": 10.2,
+      "breakoutRate": 0.64,
+      "medianTopOutlier": 10.1,
       "smallChannelShare": 0.7,
       "bigChannelShare": 0.13,
       "newcomerRate": 0.84,
@@ -657,11 +657,11 @@
       "qkRQvGIVqGk",
       "O6Tg1Ld_Bxs",
       "_0u3b2xJSy8",
-      "klxMXOfTMxY",
       "66zi0uVj7yY",
       "4mHqLLaiRkI",
       "He-FJS5FwBU",
       "Jhq8NqmPd4U",
+      "klxMXOfTMxY",
       "VbAPJ0zJj8I",
       "ofLoXE4ylrA",
       "10iDJ1hlvo4"
@@ -677,8 +677,8 @@
     "metrics": {
       "channels": 40,
       "opportunity": 86,
-      "breakoutRate": 0.56,
-      "medianTopOutlier": 6.3,
+      "breakoutRate": 0.62,
+      "medianTopOutlier": 6.5,
       "smallChannelShare": 0.4,
       "bigChannelShare": 0.3,
       "newcomerRate": 0.57,
@@ -694,11 +694,11 @@
       "_hRUwszACj0",
       "ncEVnCAjzDA",
       "wKtSXkINwLU",
-      "fDG7CR6ndd0",
       "UUksRXJ1QLc",
       "ecKxuxTM6ks",
       "A-Wn6ICeGfo",
-      "9ToUku6E3k8"
+      "9ToUku6E3k8",
+      "yahqlu_rsKI"
     ]
   },
   {
@@ -711,8 +711,8 @@
     "metrics": {
       "channels": 40,
       "opportunity": 87,
-      "breakoutRate": 0.69,
-      "medianTopOutlier": 28.4,
+      "breakoutRate": 0.72,
+      "medianTopOutlier": 20.1,
       "smallChannelShare": 0.63,
       "bigChannelShare": 0.18,
       "newcomerRate": 0.93,
@@ -760,13 +760,13 @@
       "1dVqzXlLd0c",
       "Y6MNw7s3UrQ",
       "uYM7kzv-R0Y",
-      "BcBk99uhxo0",
       "kGrwcbjHY60",
+      "BcBk99uhxo0",
       "3CWqkjLcom0",
       "x-_PPxnQCYs",
       "XuOxszx1TU0",
-      "YM003m7Of20",
-      "MsppYPIw0hg"
+      "MsppYPIw0hg",
+      "YM003m7Of20"
     ]
   },
   {
@@ -881,8 +881,8 @@
     "metrics": {
       "channels": 40,
       "opportunity": 87,
-      "breakoutRate": 0.68,
-      "medianTopOutlier": 9.4,
+      "breakoutRate": 0.65,
+      "medianTopOutlier": 9.5,
       "smallChannelShare": 0.57,
       "bigChannelShare": 0.18,
       "newcomerRate": 1,
@@ -893,11 +893,11 @@
     "topVideoIds": [
       "DEWoZzHh9c8",
       "V6-3wqQoxT0",
-      "klxMXOfTMxY",
       "JWweOF6CqmY",
       "KeI8_NFsKFc",
       "VVhiiHbdBO8",
       "Jhq8NqmPd4U",
+      "klxMXOfTMxY",
       "dNJlk7PmT1Q",
       "S0TYAPM1zkk",
       "67GrBIaI3zc",
@@ -913,30 +913,30 @@
     "rpm": null,
     "firstSeen": "2026-11-08",
     "metrics": {
-      "channels": 40,
+      "channels": 39,
       "opportunity": 90,
-      "breakoutRate": 0.68,
+      "breakoutRate": 0.64,
       "medianTopOutlier": 9.6,
-      "smallChannelShare": 0.83,
+      "smallChannelShare": 0.82,
       "bigChannelShare": 0,
-      "newcomerRate": 0.73,
-      "uploadsPerWeek": 3.7,
-      "shortsShare": 0.55,
+      "newcomerRate": 0.79,
+      "uploadsPerWeek": 3.5,
+      "shortsShare": 0.54,
       "confidence": "high"
     },
     "topVideoIds": [
-      "yv0Omu_eqX0",
       "9xojDQVXbOo",
-      "t5tForUF5tg",
       "fc3qf2phFMg",
+      "t5tForUF5tg",
       "8uSi4lTMx1k",
-      "Yvs1hXxrMhQ",
       "kfAVsWE4eTk",
       "fyt-rOnr9M0",
+      "1nppe35Llsg",
       "EQmK1_Audaw",
-      "R2W-LyHBcnY",
+      "T3LAC69qtGc",
       "Ibm1h1FG3Fk",
-      "1nppe35Llsg"
+      "R2W-LyHBcnY",
+      "U6a6Usu2KOg"
     ]
   },
   {
@@ -960,7 +960,7 @@
       "channels": 40,
       "opportunity": 84,
       "breakoutRate": 0.73,
-      "medianTopOutlier": 12.7,
+      "medianTopOutlier": 11.9,
       "smallChannelShare": 0.38,
       "bigChannelShare": 0.38,
       "newcomerRate": 1,
@@ -1202,8 +1202,8 @@
       "Qrbj86v7abk",
       "ncEVnCAjzDA",
       "Xe-qx_UCanE",
-      "vpYbtCu_65Y",
-      "Gqt6zi4a_jo"
+      "Gqt6zi4a_jo",
+      "TsUcoL8UaIw"
     ]
   },
   {
@@ -1268,30 +1268,30 @@
     },
     "firstSeen": "2026-11-06",
     "metrics": {
-      "channels": 40,
+      "channels": 39,
       "opportunity": 84,
-      "breakoutRate": 0.66,
-      "medianTopOutlier": 10.6,
-      "smallChannelShare": 0.43,
+      "breakoutRate": 0.68,
+      "medianTopOutlier": 10.7,
+      "smallChannelShare": 0.41,
       "bigChannelShare": 0.38,
       "newcomerRate": 1,
-      "uploadsPerWeek": 1.9,
-      "shortsShare": 0.31,
+      "uploadsPerWeek": 1.8,
+      "shortsShare": 0.29,
       "confidence": "high"
     },
     "topVideoIds": [
       "8H8JDxuFQTU",
-      "8nQicKamRGQ",
-      "FDA2V5pK-cU",
       "H_j0YTL_hwM",
       "WD8criVmXNw",
       "nmckN48NYjc",
       "pQZH0xWXa_w",
       "CDcKaBXcooo",
-      "f1gkkzHZxNg",
       "eJf9VSZ2Ch4",
       "-ocTkfJi3nE",
-      "nL3iBWnOZPI"
+      "6wPcR6MrsIk",
+      "RFhLRzWSFLA",
+      "IDN-q-nWnwg",
+      "3MdlGYuBVsc"
     ]
   },
   {
@@ -1334,7 +1334,7 @@
       "GBsxlpC8ZZ8",
       "SD8UwVm_SDI",
       "BJRcDDMuPb4",
-      "f1gkkzHZxNg"
+      "LHiLrBc1qPg"
     ]
   },
   {
@@ -1397,7 +1397,7 @@
       "bigChannelShare": 0.18,
       "newcomerRate": 1,
       "uploadsPerWeek": 2.3,
-      "shortsShare": 0.15,
+      "shortsShare": 0.16,
       "confidence": "high"
     },
     "topVideoIds": [
@@ -1479,7 +1479,6 @@
       "confidence": "high"
     },
     "topVideoIds": [
-      "QPa9UZDYNIw",
       "YJnW5F_kQJ8",
       "iwL2jCZXOug",
       "20dd34aPxsU",
@@ -1490,7 +1489,8 @@
       "96KxXt9I9kY",
       "PRWXezOMLVU",
       "RtB46XC0QZk",
-      "ze7DRt9xAF8"
+      "ze7DRt9xAF8",
+      "ZDlOzcGZ2o8"
     ]
   },
   {
@@ -1509,7 +1509,7 @@
       "bigChannelShare": 0.08,
       "newcomerRate": 0.5,
       "uploadsPerWeek": 4.7,
-      "shortsShare": 0.21,
+      "shortsShare": 0.2,
       "confidence": "high"
     },
     "topVideoIds": [
@@ -1537,7 +1537,7 @@
     "metrics": {
       "channels": 40,
       "opportunity": 85,
-      "breakoutRate": 0.68,
+      "breakoutRate": 0.7,
       "medianTopOutlier": 12.3,
       "smallChannelShare": 0.53,
       "bigChannelShare": 0.33,
@@ -1552,13 +1552,13 @@
       "y7Dpb8VtGLE",
       "w-vInjgBJSc",
       "uOnu9vGsqi4",
+      "Q1cNb8kVdY8",
       "n4eOcHlF3X4",
       "jr2qm1C8DHQ",
       "7qHiXMub8AE",
-      "Q1cNb8kVdY8",
+      "R9qib2GIEnc",
       "xVGp-A7z9ls",
-      "ewaLIdIwEpI",
-      "R9qib2GIEnc"
+      "ewaLIdIwEpI"
     ]
   },
   {
@@ -1587,7 +1587,7 @@
       "bigChannelShare": 0.28,
       "newcomerRate": 0.67,
       "uploadsPerWeek": 1,
-      "shortsShare": 0.37,
+      "shortsShare": 0.36,
       "confidence": "high"
     },
     "topVideoIds": [
@@ -1601,8 +1601,8 @@
       "D_4LZOcKhm8",
       "FBGspBzVW9Q",
       "z1_5Kj316s4",
-      "AvXNY0gG-24",
-      "v6sw0yGuRZA"
+      "v6sw0yGuRZA",
+      "TjFvRIMDQFA"
     ]
   },
   {
@@ -1625,7 +1625,7 @@
       "channels": 40,
       "opportunity": 84,
       "breakoutRate": 0.71,
-      "medianTopOutlier": 16.4,
+      "medianTopOutlier": 16.9,
       "smallChannelShare": 0.35,
       "bigChannelShare": 0.28,
       "newcomerRate": 1,
@@ -1642,10 +1642,10 @@
       "ANEFxkR_sNQ",
       "TCWHDTYCO5U",
       "CDcKaBXcooo",
-      "f1gkkzHZxNg",
       "l2KXZ8592jM",
       "ndQH0j21Kb8",
-      "6wPcR6MrsIk"
+      "6wPcR6MrsIk",
+      "uhCpOWelj0M"
     ]
   },
   {
@@ -1745,8 +1745,8 @@
     "metrics": {
       "channels": 40,
       "opportunity": 86,
-      "breakoutRate": 0.57,
-      "medianTopOutlier": 7.2,
+      "breakoutRate": 0.62,
+      "medianTopOutlier": 7.6,
       "smallChannelShare": 0.45,
       "bigChannelShare": 0.28,
       "newcomerRate": 0.9,
@@ -1756,17 +1756,17 @@
     },
     "topVideoIds": [
       "N_1vbRDACmM",
+      "qqpnmZiDkgY",
       "a5oe5zhZNcQ",
       "u_2Sm9ijXOw",
-      "qqpnmZiDkgY",
       "kiSY37sBVPc",
       "N_MljoQ0zjU",
       "n8Np4Jgb2tk",
-      "I9a3RJnpfPs",
       "HZhaphyOVTc",
       "jgK_1M4UboY",
-      "xoqNoGvMMUA",
-      "cntPYcI6zUw"
+      "UIJ3_pTOv7g",
+      "cntPYcI6zUw",
+      "ixk1RvAJmyo"
     ]
   },
   {
@@ -1795,17 +1795,17 @@
       "bigChannelShare": 0.28,
       "newcomerRate": 1,
       "uploadsPerWeek": 2.9,
-      "shortsShare": 0.36,
+      "shortsShare": 0.37,
       "confidence": "high"
     },
     "topVideoIds": [
+      "K7hQdADINuk",
       "B4LySXFgPsk",
       "WovYe8Ti5VA",
       "_gsyLyK42p0",
       "ragNuHz-OsE",
       "VHn9gJoQWYE",
       "v6vQFyUfHl8",
-      "ze-Z-cGiGe4",
       "rIAlmoLZSfc",
       "N8kmcjRvFww",
       "qjxKp13mEsM",
@@ -1833,28 +1833,28 @@
     "metrics": {
       "channels": 40,
       "opportunity": 87,
-      "breakoutRate": 0.74,
-      "medianTopOutlier": 9.5,
+      "breakoutRate": 0.69,
+      "medianTopOutlier": 10.6,
       "smallChannelShare": 0.33,
       "bigChannelShare": 0.35,
       "newcomerRate": 1,
-      "uploadsPerWeek": 4.8,
+      "uploadsPerWeek": 4.3,
       "shortsShare": 0.31,
       "confidence": "high"
     },
     "topVideoIds": [
       "AqwbuGM-Dh8",
       "wPW0mEhgY4M",
-      "JgBP9i5pQws",
       "Ibo_3MRSD34",
+      "JgBP9i5pQws",
       "0H3PppxX1Qs",
-      "_0Ba0VMA618",
-      "bNPsvA8PbOI",
-      "CKf2gKt9ogY",
       "aWuJahRNfYY",
       "Vu64ST0stoE",
-      "uZ5Pv0r-tuE",
-      "FqM7tTO2jsQ"
+      "bNPsvA8PbOI",
+      "CKf2gKt9ogY",
+      "QtzLTeYp-dc",
+      "FqM7tTO2jsQ",
+      "uZ5Pv0r-tuE"
     ]
   },
   {
@@ -1865,15 +1865,15 @@
     "rpm": null,
     "firstSeen": "2026-11-09",
     "metrics": {
-      "channels": 39,
-      "opportunity": 80,
-      "breakoutRate": 0.43,
-      "medianTopOutlier": 3.4,
-      "smallChannelShare": 0.74,
+      "channels": 40,
+      "opportunity": 75,
+      "breakoutRate": 0.38,
+      "medianTopOutlier": 3.3,
+      "smallChannelShare": 0.75,
       "bigChannelShare": 0.03,
       "newcomerRate": 0.42,
       "uploadsPerWeek": 2.3,
-      "shortsShare": 0.48,
+      "shortsShare": 0.49,
       "confidence": "high"
     },
     "topVideoIds": [
@@ -1882,13 +1882,13 @@
       "wBwKylPehuA",
       "tQJoVqmnfJM",
       "ZwvzzhpI_oE",
+      "fcKZGbWT6_4",
       "CLj14iz01Vw",
       "Dt01lqsa1mM",
-      "fcKZGbWT6_4",
-      "fjd2Ph15tiE",
       "4RXnHwj4tXs",
       "kQU7vmLe4g8",
-      "Y3qj2N8WTNI"
+      "tpgW9ZRscUc",
+      "QOX1_a2AILo"
     ]
   },
   {
@@ -1901,18 +1901,18 @@
     "metrics": {
       "channels": 40,
       "opportunity": 86,
-      "breakoutRate": 0.67,
+      "breakoutRate": 0.74,
       "medianTopOutlier": 10.6,
       "smallChannelShare": 0.53,
       "bigChannelShare": 0.25,
       "newcomerRate": 0.93,
-      "uploadsPerWeek": 3.3,
+      "uploadsPerWeek": 3.2,
       "shortsShare": 0.43,
       "confidence": "high"
     },
     "topVideoIds": [
-      "N9czPal_nAY",
       "YkHO3I1Mi2w",
+      "N9czPal_nAY",
       "l4KAUTspXiY",
       "I_Aqqj6yRxE",
       "rzAIapzHOZs",
@@ -1969,8 +1969,8 @@
     "metrics": {
       "channels": 40,
       "opportunity": 87,
-      "breakoutRate": 0.56,
-      "medianTopOutlier": 6,
+      "breakoutRate": 0.51,
+      "medianTopOutlier": 5.5,
       "smallChannelShare": 0.33,
       "bigChannelShare": 0.23,
       "newcomerRate": 0.5,
@@ -2123,10 +2123,10 @@
       "RtrCnriVrhQ",
       "j_IaRrP3JlY",
       "_xVD7g0LsoM",
-      "cWILpFpc1uk",
       "kAia16a2N9Y",
       "4EdCHn2gyeA",
-      "lzQnWnL7eeY"
+      "lzQnWnL7eeY",
+      "QiaabPulF1g"
     ]
   },
   {
@@ -2138,14 +2138,14 @@
     "firstSeen": "2026-11-12",
     "metrics": {
       "channels": 39,
-      "opportunity": 64,
-      "breakoutRate": 0.36,
+      "opportunity": 62,
+      "breakoutRate": 0.33,
       "medianTopOutlier": 0,
       "smallChannelShare": 0.79,
       "bigChannelShare": 0.08,
       "newcomerRate": 0.22,
       "uploadsPerWeek": 2,
-      "shortsShare": 0.37,
+      "shortsShare": 0.36,
       "confidence": "high"
     },
     "topVideoIds": [
@@ -2153,14 +2153,14 @@
       "uRaMh5ptHpk",
       "s-FeRmCMy1I",
       "TknNb-34W7U",
-      "zw9ARlmOOsw",
-      "7eDcQulDulw",
       "eABNwAWb1JI",
       "jDZpIwUzYJ0",
-      "NdeA5tgA2a0",
       "YSW7VUcdWPU",
+      "NdeA5tgA2a0",
       "RaOvl76zya8",
-      "xhzl2qMRXKU"
+      "xhzl2qMRXKU",
+      "Vwd6Og54WJs",
+      "6ACbbJM4G0s"
     ]
   },
   {
@@ -2221,12 +2221,12 @@
       "Vj4wdeW6tXY",
       "w4tq_A7mCBY",
       "BcL1CIEwbV4",
-      "hnVMCafNs6k",
+      "A0fECnj5sas",
       "dJNb_LFz_bQ",
+      "hnVMCafNs6k",
       "npB7CaI6OK4",
       "46yiri2kZnc",
       "oPjHsmqbO_o",
-      "A0fECnj5sas",
       "c0pwLM5IRMA",
       "6JnQIMzHVu0"
     ]
@@ -2241,12 +2241,12 @@
     "metrics": {
       "channels": 40,
       "opportunity": 86,
-      "breakoutRate": 0.54,
-      "medianTopOutlier": 6.8,
+      "breakoutRate": 0.51,
+      "medianTopOutlier": 5.7,
       "smallChannelShare": 0.38,
       "bigChannelShare": 0.3,
       "newcomerRate": 1,
-      "uploadsPerWeek": 3.4,
+      "uploadsPerWeek": 3.5,
       "shortsShare": 0.27,
       "confidence": "high"
     },
@@ -2308,9 +2308,9 @@
     "firstSeen": "2026-11-14",
     "metrics": {
       "channels": 40,
-      "opportunity": 73,
-      "breakoutRate": 0.44,
-      "medianTopOutlier": 4.2,
+      "opportunity": 75,
+      "breakoutRate": 0.46,
+      "medianTopOutlier": 4.3,
       "smallChannelShare": 0.63,
       "bigChannelShare": 0.1,
       "newcomerRate": 0.29,
@@ -2354,8 +2354,8 @@
     "metrics": {
       "channels": 40,
       "opportunity": 82,
-      "breakoutRate": 0.84,
-      "medianTopOutlier": 20.2,
+      "breakoutRate": 0.82,
+      "medianTopOutlier": 14.6,
       "smallChannelShare": 0.25,
       "bigChannelShare": 0.53,
       "newcomerRate": 1,
@@ -2370,12 +2370,12 @@
       "VimjnrMizvw",
       "K8jXPkslcrE",
       "6zEoJ0G4q5E",
-      "XuXmpTUf0T4",
+      "Mn56pq2ec0U",
+      "57oOvfJCz9k",
       "snSGMj-R9j4",
       "k48J4rKB0lM",
-      "57oOvfJCz9k",
-      "oifnIUftV7g",
-      "sVpR31atDqo"
+      "CqC6WuB3LBk",
+      "NUqXSqqyDac"
     ]
   },
   {
@@ -2679,9 +2679,9 @@
     "firstSeen": "2026-11-21",
     "metrics": {
       "channels": 40,
-      "opportunity": 79,
-      "breakoutRate": 0.49,
-      "medianTopOutlier": 4.5,
+      "opportunity": 80,
+      "breakoutRate": 0.5,
+      "medianTopOutlier": 5,
       "smallChannelShare": 0.88,
       "bigChannelShare": 0.03,
       "newcomerRate": 0.35,
