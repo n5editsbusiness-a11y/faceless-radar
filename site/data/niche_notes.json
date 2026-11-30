@@ -150,14 +150,14 @@
   "updatedOn": "2026-11-09"
  },
  "hands-only-crafts": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 43 (48 yesterday); 23% of 40 channels have a 5x video (29%), the lowest rate tracked. All 12 top videos are Shorts; 10s Tingles (89 subscribers) has 5, led by a kinetic-sand video at 5,760.1x (43,201 views).",
+  "summary": "Titles only; thumbnails could not be viewed today. Score 52 (47 yesterday); 26% of 39 channels have a 5x video (24%). All 12 top videos are Shorts, 5 from ไอทีย่อยง่าย (90 subscribers). 3 of the 12 are not crafts by title, so read the rate as noisy.",
   "titlePatterns": [
-   "\"Combing Kinetic Sand & Tiny Shells for Instant Calm 🐚⏳ #ASMR #Shorts\"",
-   "\"Dropping Glass Marbles into a Resonant Brass Singing Bowl 🔮🔔 #shorts #asmr\"",
-   "\"Tiny <object> Machine Is So Satisfying\", e.g. \"Tiny Checkerboard Cookie Layering Machine Is So Satisfying\"",
-   "\"Satisfying 3D Autumn <object> Craft ASMR | No Voiceover\", e.g. \"Satisfying 3D Autumn Cinnamon Sachet Craft ASMR | No Voiceover\""
+   "\"<Verb>ing <material> into <result> 🧼🌿 #shorts #asmr\", e.g. \"Carving Sun-Dried Botanical Soap into Thin Ribbons\" (315.7x)",
+   "\"<Material A> vs. <Material B>\", e.g. \"Colored Ice Prisms vs. Sizzling Hot Slate Stone\" (303.1x)",
+   "Teaser in brackets, e.g. \"Splitting Glowing Raw Quartz Crystals 💎✨ (wait for the crack!)\" (290x)",
+   "\"Tiny <object> <machine> Is So Satisfying\", e.g. \"Tiny Éclair Filling & Mirror-Glazing Machine Is So Satisfying\" (319.4x)"
   ],
-  "updatedOn": "2026-11-16"
+  "updatedOn": "2026-11-30"
  },
  "archival-restoration": {
   "summary": "Titles only; thumbnails could not be viewed today. 68% of 40 channels have a 5x video; typical best outlier is 10.7x. 10 of the top 12 videos come from channels under 100K subscribers and 2 of the 12 are Shorts.",
@@ -190,14 +190,14 @@
   "updatedOn": "2026-11-10"
  },
  "retirement-planning": {
-  "summary": "Titles only; thumbnails could not be viewed today. 81% of 38 channels have a 5x video; typical best outlier is 10.9x. All 12 top videos are long-form (7 to 33 minutes, none are Shorts); 4 have Hindi titles, mostly Indian pension and fixed-deposit topics.",
+  "summary": "Titles only; thumbnails could not be viewed today. 77% of 40 channels have a 5x video (69% yesterday); typical best outlier 10.3x (10.6x). 10 of the top 12 are long-form, median 16.2 minutes. Brighter Super (3,450 subscribers) has 3, led by a 928.2x video on super at 60.",
   "titlePatterns": [
-   "\"<Benefit> at <age>? <qualifier>\", e.g. \"Full Social Security at 60? New Bill Explained.\"",
-   "\"If Your IRA Is Under This Number, ...\", e.g. \"If Your IRA Is Under This Number, RMDs Barely Matter\"",
-   "\"Top 5 BEST <plan type> for <year>!\", e.g. \"Top 5 BEST Medicare Advantage Plans for 2027!\"",
-   "\"This Is The MINIMUM <income> EVERYONE Gets In <country>\", e.g. \"...Retirement Income EVERYONE Gets In Canada\""
+   "\"What happens to your <benefit> at <age>? What you need to know\", e.g. the super-at-60 title (928.2x)",
+   "\"<N> Ways to Keep Your Full <benefit> (Don't Miss These)\", e.g. \"5 Ways to Keep Your Full OAS Cheque (Don't Miss These)\" (63.4x)",
+   "\"<Policy> Explained in Simple Language — <N> Changes, <N> Hidden Catches\", e.g. the NPS 3.0 title (64.4x)",
+   "\"<Politician>'s NEW <law> Just Passed! - What Changed?\", e.g. \"Trump's NEW Social Security Law Just Passed! - What Changed?\" (172x)"
   ],
-  "updatedOn": "2026-11-10"
+  "updatedOn": "2026-11-30"
  },
  "drone-light-shows": {
   "summary": "Titles only; thumbnails could not be viewed today. 83% of 40 channels have a 5x video; typical best outlier is 16.5x. 21 of 40 channels have under 100K subscribers. 3 of the top 12 videos are off-topic (a basketball practice, a clothing-wholesale vlog), so read as provisional.",
@@ -338,14 +338,14 @@
   "updatedOn": "2026-11-29"
  },
  "fireplace-holiday-ambience": {
-  "summary": "Titles only; thumbnails could not be viewed today. First day with data: 40 channels, 26% have a 5x video, typical best outlier 0x, score 49. 7 of the top 12 are jazz mixes from Sunday Jazz and Cozy Corner Jazz; the most-viewed (136,999) is a fireplace video.",
+  "summary": "Titles only; thumbnails could not be viewed today. Score 50 (52 yesterday); 26% of 38 channels have a 5x video (29%); typical best outlier 0x. 8 of the top 12 are 11 to 20 second Shorts from channels under 50 subscribers; the longest top video runs 187 minutes.",
   "titlePatterns": [
-   "\"☕ Cozy Autumn Jazz 🍂 Smooth Melodies for Relaxation, Peace & a Quiet Afternoon\"",
-   "\"Cozy Autumn Cottage Jazz 🍁 Warm Fireplace Ambience & Relaxing Piano Jazz\"",
-   "\"Romantic Fireplace 4K | 2 Hours of Slow Relaxing Music | Cozy Date Night Ambience\"",
-   "\"Winter Wind & Fireplace Sounds | Cozy Snowy Cabin Ambience for Deep Sleep and Peaceful Nights\""
+   "\"Cozy Winter Cabin ❄️🔥 | Crackling Fireplace & Snowy Forest Ambience #Shorts\" (348x)",
+   "\"🌙 Midnight Winter Cabin 🔥 | Cozy Fireplace & Magical Snowfall ❄️ #Shorts\" (342x)",
+   "\"Mystical Blue Fire in an Enchanted Forest 🔥💙✨ #Shorts\" (313.7x)",
+   "\"[No Ads] Peaceful Rainy Night in Cozy Cabin 🌧️ Soft Piano & Fireplace for Deep Sleep\" (205.3x)"
   ],
-  "updatedOn": "2026-11-16"
+  "updatedOn": "2026-11-30"
  },
  "business-case-studies": {
   "summary": "Titles only; thumbnails could not be viewed today. Score 81 (79 yesterday), 49% of 40 channels have a 5x video (46%), typical best outlier 4.3x (3.7x). 8 of the top 12 are Shorts, 4 from Boring Makes Bank; 90% of channels are small. 2 of the 12 are not business stories.",
@@ -561,5 +561,25 @@
    "Time-boxed build, e.g. \"Build Your First AI Agent in 10 Minutes — No Coding\" (33.6x)"
   ],
   "updatedOn": "2026-11-29"
+ },
+ "medieval-history": {
+  "summary": "Titles only; thumbnails could not be viewed today. Score 89 (87 yesterday); typical best outlier 5.5x (4.3x); 50% of 40 channels have a 5x video. Primitive X (598 subscribers) holds the top 3 spots, each 13 to 21 minutes. Some top-12 entries are off-niche.",
+  "titlePatterns": [
+   "\"Why <people> <did something unusual> at −50°C?\", e.g. \"Why the Chukchi Slept Naked at −50°C ?\" (335x)",
+   "\"How Did Medieval <group> Survive Winter in <place>?\", e.g. the monks title (399.3x)",
+   "\"How Long Did a Medieval <thing> Actually <verb>?\", e.g. \"How Long Did a Medieval Battle Actually Last?\" (218.4x)",
+   "\"Did Medieval <group> <do X> Less Than You?\", e.g. \"Did Medieval Peasants Work Less Than You?\" (32.7x)"
+  ],
+  "updatedOn": "2026-11-30"
+ },
+ "aviation": {
+  "summary": "Titles only; thumbnails could not be viewed today. Typical best outlier rose from 12.3x to 18.4x; 73% of 40 channels have a 5x video (70%). All 12 top videos are long-form, median 11.3 minutes. 7 of 12 cover crashes, hijackings or 9/11; 3 are off-topic by title.",
+  "titlePatterns": [
+   "\"The Last <N> Seconds of the <aircraft> Before The Crash\", e.g. the Florida Learjet 60 title (4,169.3x)",
+   "\"What Happened Before the <aircraft> Crash?\", e.g. \"What Happened Before the Florida Learjet Crash?\" (619.4x)",
+   "\"Why the Soviet <aircraft> Only Flew Once\" or \"...Crashed in Front of the Whole World\" (298.8x, 195.1x)",
+   "\"The <aircraft> Was a Failure. So Why Did the <country> Love It?\", e.g. the P-39 Airacobra title (219x)"
+  ],
+  "updatedOn": "2026-11-30"
  }
 }

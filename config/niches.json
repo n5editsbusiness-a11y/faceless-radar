@@ -444,5 +444,15 @@
     "id": "food-explainers", "name": "Food history and explainers", "group": "Science",
     "description": "Narrated explainers on where dishes come from, how foods are made and why people eat what they eat, built from footage, maps and animation.",
     "queries": ["food history explained", "origin of famous dishes", "how food is made explained"]
+  },
+  {
+    "id": "language-learning-shorts", "name": "Language learning shorts", "group": "Life and audio",
+    "description": "Short phrase and vocabulary lessons, such as phrases natives use, built from text on screen, illustration and voiceover.",
+    "queries": ["spanish phrases natives use", "english phrases for beginners", "learn a language in minutes"]
+  },
+  {
+    "id": "dream-meanings", "name": "Dream meanings", "group": "Life and audio",
+    "description": "Narrated videos on what common dreams are said to mean, built from stock footage, illustration and AI art.",
+    "queries": ["dream meanings explained", "what do dreams mean", "common dreams and their meanings"]
   }
 ]
