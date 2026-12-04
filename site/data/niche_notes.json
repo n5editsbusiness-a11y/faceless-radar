@@ -110,14 +110,14 @@
   "updatedOn": "2026-11-27"
  },
  "sleep-ambient": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 77 (82 yesterday); typical best outlier 2.5x (10.9x); 46% of 38 channels have a 5x video (56%). 9 of the top 12 are baby lullabies or kids songs, 5 of them from Grandma's Dream Village (999 subscribers).",
+  "summary": "Titles only; thumbnails could not be viewed today. Score 75 (77 yesterday); 47% of 38 channels have a 5x video (46%); typical best outlier 3.5x (2.5x). 9 of the top 12 are lullabies or kids songs, 5 from Grandma's Dream Village (1,110 subscribers).",
   "titlePatterns": [
-   "\"<Name>'s Moonlight Lullaby | Baby Sleep Music & Bedtime Lullaby\", e.g. \"Grandma Rose’s Moonlight Lullaby | Baby Sleep Music & Bedtime Lullaby\"",
-   "Outcome promise, e.g. \"The Best Lullaby to Help Your Baby Fall Asleep Fast\"",
-   "\"Baby Lullaby <emoji> <Scene> with <Character> | Sleep Music\", e.g. \"Baby Lullaby 🎃🚂 Sleepy Pumpkin Train with Ben the Bunny | Sleep Music\"",
-   "\"<Festival> relaxing song ( deep sleep 😴)\", e.g. \"Chhath puja relaxing song 🥰 ( deep sleep 😴)\""
+   "\"<Name>'s Moonlight Lullaby | Baby Sleep Music & Bedtime Lullaby\", e.g. the Grandma Rose title (19,979.1x)",
+   "\"Lullaby for Babies 🌙 <dream scene> | Baby Sleep Song\", e.g. \"Lullaby for Babies 🌙 Sweet Dreams on an Autumn Night | Baby Sleep Song\" (8,470.7x)",
+   "\"Fall Asleep Instantly: <scene> Lullaby\", e.g. \"Fall Asleep Instantly: Cozy Rain Lullaby in Grandma’s Dream Village 🌙\" (2,022.1x)",
+   "\"<Festival> relaxing 😌 (Deep sleep 💤)\", e.g. \"Chhath puja relaxing 😌 (Deep sleep 💤) #relaxing #deepsleep\" (275x)"
   ],
-  "updatedOn": "2026-11-27"
+  "updatedOn": "2026-12-04"
  },
  "motivation": {
   "summary": "Titles only; thumbnails could not be viewed today. 40 channels, 68% breakout rate, typical best outlier 9.8x, 37% of uploads are Shorts. Top 12 split into 3 movie or celebrity clip edits, 4 motivational rap songs and 5 Hindi or Islamic quote videos.",
@@ -140,14 +140,14 @@
   "updatedOn": "2026-11-22"
  },
  "gaming-lore": {
-  "summary": "Titles only; thumbnails could not be viewed today. 35 channels, 59% breakout rate, typical best outlier 5.2x. 6 of the top 12 videos come from Think Story (ending and episode explainers) and 5 from Pixden (Street Fighter lore), so two channels set the picture.",
+  "summary": "Titles only; thumbnails could not be viewed today. Score 77 (unchanged); 58% of 40 channels have a 5x video (59% yesterday); typical best outlier 5.3x (5.7x). 5 of the top 12 name GTA 6; 9 come from Pixden (4), Think Story (3) and Sleepy Star (2).",
   "titlePatterns": [
-   "\"<Title> Ending Explained!\", e.g. \"CRYSTAL LAKE Ending Explained!\"",
-   "\"<Character>: The Complete Story | <Game>\", e.g. \"Akuma: The Complete Story | Street Fighter\"",
-   "\"<Game> Lore Explained in Under 15 Minutes\"",
-   "\"<Title> FULL Story Explained!\", e.g. \"Terrible Lizards FULL Story Explained!\""
+   "\"<Game>: DON'T Make These Mistakes in Chapter <N> (No Spoilers)\", e.g. the GTA 6 Chapter 2 video (365.7x)",
+   "\"<Title> Ending Explained: <character twist>\", e.g. \"Sunrise on the Reaping Ending Explained: Haymitch’s Promise #shorts\" (42.8x)",
+   "\"What We Already Know About <subject> - <Game> Lore\", e.g. \"What We Already Know About Sentinel - The Elder Scrolls VI Lore\" (26.5x)",
+   "\"All <creatures> In <Game> Explained!\", e.g. \"All Dinosaur Monsters In Terrible Lizards Explained!\" (16.5x)"
   ],
-  "updatedOn": "2026-11-09"
+  "updatedOn": "2026-12-04"
  },
  "hands-only-crafts": {
   "summary": "Titles only; thumbnails could not be viewed today. Score 52 (47 yesterday); 26% of 39 channels have a 5x video (24%). All 12 top videos are Shorts, 5 from ไอทีย่อยง่าย (90 subscribers). 3 of the 12 are not crafts by title, so read the rate as noisy.",
@@ -378,14 +378,13 @@
   "updatedOn": "2026-11-17"
  },
  "real-estate-investing": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 86 (94 yesterday); 40 channels, 79% with a 5x video, typical best outlier 9.2x, all unchanged. 3 of the top 12 are about housing or home building; 8 of 12 are Shorts. Read as provisional.",
+  "summary": "Titles only; thumbnails could not be viewed today. Score 86 (unchanged); 76% of 40 channels have a 5x video (71% yesterday); typical best outlier 9x (8.1x). 8 of the top 12 are Shorts. Only 5 of the 12 titles are clearly about property or housing.",
   "titlePatterns": [
-   "\"<Option A> vs <Option B> in <city> | Which One Should You Buy?\", e.g. \"2BHK vs 3BHK in Pune | Which One Should You Buy? | Location, Budget, Maintenance & Future Resale\"",
-   "\"<Market> Just Took a Very Strange Turn\", e.g. \"America’s Housing Market Just Took a Very Strange Turn\"",
-   "\"How <business> Actually Makes Money\", e.g. \"How Construction Equipment Rental Actually Makes Money\"",
-   "Stacked hashtags after a Short title, e.g. \"#shorts #podcast #rjkarthik #motivational\""
+   "\"<Market> Just Took a Very Strange Turn\", e.g. \"America’s Housing Market Just Took a Very Strange Turn\" (57.1x)",
+   "\"<City>'s <year> Property Supply Shock: What Investors Need to Know\", e.g. the Dubai 2027 title (37.7x)",
+   "\"<Project> Exposed: Don't Invest Before Watching This!\", e.g. \"LDA IT City Lucknow Exposed: Don't Invest Before Watching This! Ground Report 2026 #shorts\" (27.5x)"
   ],
-  "updatedOn": "2026-11-18"
+  "updatedOn": "2026-12-04"
  },
  "remote-work-digital-nomad": {
   "summary": "Titles only; thumbnails could not be viewed today. Score 62 (66 yesterday); 32% of 40 channels have a 5x video (38%); typical best outlier 3.2x (3.7x); 78% are small. 5 of the top 12 are job or remote-work titles; 7 are TV, phone or storage tips or a bank ad.",
@@ -438,14 +437,14 @@
   "updatedOn": "2026-11-19"
  },
  "rail-explainers": {
-  "summary": "Titles only; thumbnails could not be viewed today. New niche: 35 channels, 73% have a 5x video, typical best outlier 17.3x, score 88. 4 of the top 12 titles are in Hindi or Telugu; 3 of the 12 are off-topic (a share analysis, a news report, a game).",
+  "summary": "Titles only; thumbnails could not be viewed today. Score 88 (unchanged); 74% of 40 channels have a 5x video (71% yesterday); typical best outlier 15.6x (13.8x). 5 of the top 12 are new since yesterday. Several are off-topic by title (silver, gold, KFC), so read it as noisy.",
   "titlePatterns": [
-   "\"Every US <railway thing> Explained in 9 Minutes\", e.g. \"Every US Railroad Signal Explained in 9 Minutes\" (2 of the top 12)",
-   "\"<Crash>: What Went Wrong at 8:30? | 3D Reconstructed\", e.g. \"68 Dead in Spain's High-Speed Crash: What Went Wrong at 8:30? | 3D Reconstructed\"",
-   "Question in Hindi or Telugu plus an English tag, e.g. \"ट्रेन को सिग्नल कैसे मिलता है? | Railway Signal Explained\"",
-   "\"How a tiny mistake caused <accident>\", e.g. \"How a Tiny Mistake Caused the Kolkata–Sairang Train Accident\""
+   "\"<Crash>: What Went Wrong at <time>? | 3D Reconstructed\", e.g. \"68 Dead in Spain's High-Speed Crash: What Went Wrong at 8:30? | 3D Reconstructed\" (2,455.5x)",
+   "Question in Hindi plus an English tag, e.g. \"ट्रेन को सिग्नल कैसे मिलता है? | Railway Signal Explained\" (160.1x)",
+   "\"<Train> <detail> Revealed: Full Factory Look\", e.g. \"BEML B-28 Bullet Train Colour Revealed: Full Factory Look\" (58.5x)",
+   "\"How a Tiny Mistake Caused the <place> Train Accident\", e.g. the Kolkata–Sairang title (56x)"
   ],
-  "updatedOn": "2026-11-20"
+  "updatedOn": "2026-12-04"
  },
  "sci-fi-stories": {
   "summary": "Titles only; thumbnails could not be viewed today. New niche: 39 channels, 89% have a 5x video, typical best outlier 35.8x, score 90. 82% of channels are small, none is big. 9 of the top 12 titles name HFY; 6 of the 12 come from channels under 1,000 subscribers.",
@@ -581,5 +580,15 @@
    "\"The <aircraft> Was a Failure. So Why Did the <country> Love It?\", e.g. the P-39 Airacobra title (219x)"
   ],
   "updatedOn": "2026-11-30"
+ },
+ "health-wellness": {
+  "summary": "Titles only; thumbnails could not be viewed today. Score 84 (unchanged); 68% of 40 channels have a 5x video (71% yesterday); typical best outlier 14.2x (16.9x). All 12 top videos are long format, median 7.6 minutes. 5 of the 12 are off-topic by title.",
+  "titlePatterns": [
+   "\"<Topic> Explained\" plus an exam tag, e.g. \"IM Injection Site Selection Explained | NCLEX Nursing Skills\" (136.5x)",
+   "\"<N> Morning Mistakes That Can Harm Your <organ>\", e.g. \"5 Morning Mistakes That Can Harm Your Kidney | …\" (74x)",
+   "\"Psychology of <trait>: How To <goal>\", e.g. \"Psychology of Verbal Intelligence: How To Articulate Your Thoughts Intelligently\" (71.6x)",
+   "\"Best <meal> for <need>!\", e.g. \"Best Healthy Breakfast for Diabetes & Blood Sugar Control!\" (61.2x)"
+  ],
+  "updatedOn": "2026-12-04"
  }
 }

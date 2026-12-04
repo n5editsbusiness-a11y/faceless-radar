@@ -454,5 +454,10 @@
     "id": "dream-meanings", "name": "Dream meanings", "group": "Life and audio",
     "description": "Narrated videos on what common dreams are said to mean, built from stock footage, illustration and AI art.",
     "queries": ["dream meanings explained", "what do dreams mean", "common dreams and their meanings"]
+  },
+  {
+    "id": "police-bodycam-breakdowns", "name": "Police bodycam breakdowns", "group": "Stories", "docs": true,
+    "description": "Narrated breakdowns of released police bodycam footage, built from the footage, on-screen timelines and legal context.",
+    "queries": ["police bodycam breakdown", "bodycam documentary", "police bodycam analysis"]
   }
 ]
