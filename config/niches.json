@@ -459,5 +459,15 @@
     "id": "police-bodycam-breakdowns", "name": "Police bodycam breakdowns", "group": "Stories", "docs": true,
     "description": "Narrated breakdowns of released police bodycam footage, built from the footage, on-screen timelines and legal context.",
     "queries": ["police bodycam breakdown", "bodycam documentary", "police bodycam analysis"]
+  },
+  {
+    "id": "sports-stories", "name": "Sports stories and documentaries", "group": "Stories", "docs": true,
+    "description": "Narrated stories about athletes, matches, records and sporting scandals, built from photos, footage and graphics.",
+    "queries": ["sports documentary story", "sports stories narrated", "sports scandal explained"]
+  },
+  {
+    "id": "video-game-documentaries", "name": "Video game documentaries", "group": "Life and audio", "docs": true,
+    "description": "Narrated histories of games, studios and gaming controversies, built from gameplay, screen captures and archive material.",
+    "queries": ["video game history documentary", "what happened to video game studio", "gaming documentary"]
   }
 ]

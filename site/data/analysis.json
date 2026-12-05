@@ -1,14 +1,14 @@
 {
- "date": "2026-12-04",
- "headline": "Lofi study music slips 52 to 46; a SpaceX business video hits 213.9x",
+ "date": "2026-12-05",
+ "headline": "Bodycam breakdowns debut at 86; prediction market explainers slip to 71",
  "paragraphs": [
-  "Score moves since yesterday: lofi study music fell from 52 to 46 (breakout rate 29% to 22%). Horror stories rose 75 to 77 and pet care guides 48 to 49. Sleep and ambient slipped 77 to 75, remote work and digital nomad 62 to 60, business case studies 79 to 78.",
-  "Breakouts: How They Make Billions (3,290 subscribers) reached 213.9x on \"The Real Reason SpaceX Makes Billions (It's Not Rockets)\", with 1,304,347 views. In rail, Indian Rail Dynamics hit 58.5x on a BEML B-28 bullet train Short (349,784 views).",
-  "Added niche: police bodycam breakdowns, prompted by a November Glock Media snapshot (a vendor source with one example channel; no RPM added). Titles only today: thumbnails could not be viewed, so no thumbnail tags were added."
+  "Score moves since yesterday: prediction market explainers fell from 75 to 71 (breakout rate 46% to 41%) and no-code tutorials from 85 to 82. Faceless channel how-to rose 84 to 86; remote work slipped 60 to 58. Police bodycam breakdowns got its first score, 86.",
+  "Breakouts: Bodycam Breakdown (1,270 subscribers) shows 6201.8x on \"My Kids Are in the Trunk\" (607,778 views, baseline 98, uploaded 2 October). Matched Joe (3,240 subscribers) hit 186.3x on \"Betfred Offered Him £60,000 Instead of £1.7 Million\" (721,953 views).",
+  "Added niches: sports stories and video game documentaries, based on TubeMind and Glock Media vendor snapshots from late October and early November, not proof of a rise this week. No RPM added. Thumbnails could not be viewed today, so none were tagged."
  ],
  "watch": [
-  "lofi-study-music",
-  "horror-stories",
-  "business-case-studies"
+  "police-bodycam-breakdowns",
+  "prediction-markets-explained",
+  "no-code-automation"
  ]
 }

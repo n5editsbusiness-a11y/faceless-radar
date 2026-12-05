@@ -230,14 +230,13 @@
   "updatedOn": "2026-11-17"
  },
  "robotics-humanoids": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 84 (83 yesterday), 40 channels (39); 76% have a 5x video (74%), but typical best outlier fell from 16.5x to 11.5x. Only 2 of the top 12 titles name a robot; the rest are cars, TV and news. Read as provisional.",
+  "summary": "Titles only; thumbnails could not be viewed today. Score held at 84; channels with a 5x video fell from 71% to 63% and the typical best outlier from 11.9x to 6.4x. Only 3 of the top 12 titles name a robot.",
   "titlePatterns": [
-   "\"<Country>'s New <robot> Will <big claim>\", e.g. \"Japan's New Female Robot Will Make You Question Reality\"",
-   "\"<Country>'s New $<price> <robot> Is Already Changing the World Forever\", e.g. \"China's New $7,999 Female Robot Is Already Changing the World Forever\"",
-   "\"This New <product> Will Leave You Speechless!\", e.g. \"This New American Electric Car Will Leave You Speechless!\"",
-   "\"How Do Thousands of People Live in a Single Building? <Country>’s Shocking Project\""
+   "<Country>'s New <robot> plus a big claim, e.g. \"Japan's New Female Robot Will Make You Question Reality\"",
+   "A price inside the claim, e.g. \"China's New $7,999 Female Robot Is Already Changing the World Forever\"",
+   "Short DIY build named by its function, with hashtags, e.g. \"Fire, Smoke, Flood & Humidity Detection Robot 🤖🔥#shorts  #electronics #diy #arduino\""
   ],
-  "updatedOn": "2026-11-22"
+  "updatedOn": "2026-12-05"
  },
  "coding-tutorials": {
   "summary": "Titles only; thumbnails could not be viewed today. Score rose from 78 to 87 and channels from 38 to 40; breakout rate 68% (71%), typical best outlier 5.9x (6.5x). Byte Without Bite has 3 of the top 12; the top video is a Telugu Python course at 153.8x.",
@@ -457,13 +456,13 @@
   "updatedOn": "2026-11-20"
  },
  "legal-explainers": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 93 (85 yesterday), the biggest rise; 63% of 40 channels have a 5x video (56%); typical best outlier 7.8x (6.1x). 8 of the top 12 videos are from one channel, Logic vs. Liability (1,790 subscribers).",
+  "summary": "Titles only; thumbnails could not be viewed today. Score held at 88; 63% of 40 channels have a 5x video; typical best outlier rose from 8.1x to 10.1x. 7 of the top 12 videos are from Logic vs. Liability (1,780 subscribers).",
   "titlePatterns": [
-   "<Dollar amount> <odd incident> | Legal Breakdown, e.g. \"$7,500 in Unpaid Fines Turns a Speeding Stop Into a Felony Arrest | Legal Breakdown\"",
-   "\"She <did X>, then <consequence>\" with a Legal Analysis tag, e.g. \"She Denied a Visible Crash, Then a Search Added a Felony | Legal Breakdown\"",
-   "Quoted line from the arrest, then the setting, e.g. \"\"I Refuse Your Rights to Touch Me\" — Publix Bodycam Arrest | Legal Analysis\""
+   "Incident plus a \"Legal Breakdown\" or \"Legal Analysis\" tag (6 of the top 12), e.g. \"$7,500 in Unpaid Fines Turns a Speeding Stop Into a Felony Arrest | Legal Breakdown\"",
+   "Quoted claim, \"Then\", consequence, e.g. \"She Said \"It Was My Birthday\" — Then Cops Found the Fentanyl in Her Backpack | Legal Analysis\"",
+   "Dollar figure plus the scheme, e.g. \"$6,900 Publix Refund Scam: Cashier Reprinted Receipts, Says It Made Her \"Happy\" | Bodycam Analysis\""
   ],
-  "updatedOn": "2026-11-28"
+  "updatedOn": "2026-12-05"
  },
  "car-explainers": {
   "summary": "Titles only; thumbnails could not be viewed today. Score 79 (74 yesterday); 40 channels (38); 49% have a 5x video (46%); typical best outlier 4.4x (4.1x); 88% are small. 5 of the top 12 are Keelprint 3D videos; at least 6 are not about cars.",
@@ -523,13 +522,13 @@
   "updatedOn": "2026-11-28"
  },
  "ai-news": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score unchanged at 51; breakout rate rose from 61% to 69% and the typical best outlier from 7.8x to 9.9x. 68% of 40 channels are big. 10 of the top 12 videos are Shorts; 4 are general news, not AI.",
+  "summary": "Titles only; thumbnails could not be viewed today. Score unchanged at 51; 74% of 40 channels have a 5x video (75% yesterday), typical best outlier 12x, 68% have 1M+ subscribers. 8 of the top 12 videos are Shorts.",
   "titlePatterns": [
    "<Tool> Turns Any <input> Into <output>, e.g. \"Google Flow Turns Any Photo Into A Video | A Drone Shot\"",
-   "<Question>? with a bracketed hook, 2 of the top 12, e.g. \"What Is Reverse Engineering? (And Why Everyone’s Panicking)\"",
-   "Alarm hook in quotation marks, e.g. \"Researchers Made “First Contact” With Rogue AI Agents…\""
+   "One tool for everything, e.g. \"One App for Everything You Do With AI | AI Fiesta 2.0\"",
+   "Alarm hook with quoted words, e.g. \"Researchers Made “First Contact” With Rogue AI Agents…\""
   ],
-  "updatedOn": "2026-11-28"
+  "updatedOn": "2026-12-05"
  },
  "tax-strategy": {
   "summary": "Titles only; thumbnails could not be viewed today. Score unchanged at 62; breakout rate rose from 63% to 73% and the typical best outlier from 5.9x to 7.3x. 4 of the top 12 are election or ballot-proposition explainers, not tax strategy. 57% of 40 channels are small.",
@@ -590,5 +589,25 @@
    "\"Best <meal> for <need>!\", e.g. \"Best Healthy Breakfast for Diabetes & Blood Sugar Control!\" (61.2x)"
   ],
   "updatedOn": "2026-12-04"
+ },
+ "police-bodycam-breakdowns": {
+  "summary": "Titles only; thumbnails could not be viewed today. First day of data: score 86, 79% of 40 channels have a 5x video, typical best outlier 16.9x, 83% are under 100K subscribers. 10 of the top 12 videos are long format.",
+  "titlePatterns": [
+   "A scene, then a twist with \"Then\" (5 of the top 12), e.g. \"She Argued Over the Phone. Then She Showed Up. | Bodycam\"",
+   "Incident first, \"| Bodycam\" at the end, e.g. \"My Kids Are in the Trunk — DUI Stop Takes a Bizarre Turn | Bodycam\"",
+   "A number or dollar figure in the title (7 of the top 12), e.g. \"27 Year Old Woman Caught With 26 Pounds of Cocaine On Bodycam\"",
+   "Quoted line, then the outcome, e.g. \"\"Don't Pull Me!\" — Woman's $1,139 Walmart Shoplifting Spree Ends in TOTAL DISASTER | Legal Breakdown\""
+  ],
+  "updatedOn": "2026-12-05"
+ },
+ "economics-explained": {
+  "summary": "Titles only; thumbnails could not be viewed today. Score held at 85; channels with a 5x video fell from 64% to 56%, typical best outlier from 7.3x to 6x. 6 of the top 12 videos are Shorts; several entries are off-topic.",
+  "titlePatterns": [
+   "\"Every <topic> Explained\", e.g. \"Every Money Laundering Technique Explained\"",
+   "\"How <thing> Actually Works\", e.g. \"How Inflation Actually Works (And Who It Really Hurts)\"",
+   "\"Why <a common money assumption fails>\", e.g. \"Why You’ll Never Actually Spend Your Retirement Savings\"",
+   "\"Economics of <a small business>\", e.g. \"Economics of a Turf\""
+  ],
+  "updatedOn": "2026-12-05"
  }
 }
