@@ -1,14 +1,14 @@
 {
- "date": "2026-12-05",
- "headline": "Bodycam breakdowns debut at 86; prediction market explainers slip to 71",
+ "date": "2026-12-06",
+ "headline": "Video game documentaries debut at 79; sports stories start at 66",
  "paragraphs": [
-  "Score moves since yesterday: prediction market explainers fell from 75 to 71 (breakout rate 46% to 41%) and no-code tutorials from 85 to 82. Faceless channel how-to rose 84 to 86; remote work slipped 60 to 58. Police bodycam breakdowns got its first score, 86.",
-  "Breakouts: Bodycam Breakdown (1,270 subscribers) shows 6201.8x on \"My Kids Are in the Trunk\" (607,778 views, baseline 98, uploaded 2 October). Matched Joe (3,240 subscribers) hit 186.3x on \"Betfred Offered Him £60,000 Instead of £1.7 Million\" (721,953 views).",
-  "Added niches: sports stories and video game documentaries, based on TubeMind and Glock Media vendor snapshots from late October and early November, not proof of a rise this week. No RPM added. Thumbnails could not be viewed today, so none were tagged."
+  "Score moves since yesterday: tech explainers rose from 47 to 50 (breakout rate 29% to 31%); engineering (83 to 84) and travel guides (75 to 76) gained 1. Faceless channel how-to, cyber stories and disasters each slipped 1. Video game documentaries debut at 79 and sports stories at 66.",
+  "Breakouts: Did You See? (34,700 subscribers) shows 399.4x on \"Robert Wadlow: The Tallest Man Who Ever Lived. Rare Footage Restored in Color\" (1,372,659 views). Mr Bunal Gaming (7,170 subscribers) hit 71.3x on the Short \"Is Defilade AI Slop?\" (371,008 views).",
+  "Added niches: none. The web sources found were generic lists dated before this week, and the niches they name already exist here. Sports stories (37 channels) shows a 0x typical best outlier, so read its 66 as provisional. Thumbnails could not be viewed, so no tags were added."
  ],
  "watch": [
-  "police-bodycam-breakdowns",
-  "prediction-markets-explained",
-  "no-code-automation"
+  "video-game-documentaries",
+  "tech-explainers",
+  "archival-restoration"
  ]
 }

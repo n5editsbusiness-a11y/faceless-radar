@@ -10,14 +10,14 @@
   "updatedOn": "2026-11-07"
  },
  "ancient-civilizations": {
-  "summary": "Titles only; thumbnails could not be viewed today. 73% of 40 channels have a breakout, typical best outlier is 15.7x, and 70% have under 100K subscribers. Top titles ask one curious question or promise a full history.",
+  "summary": "Titles only; thumbnails not viewed. Score held at 88; 64% of 40 channels have a 5x video, typical best outlier rose from 10.1x to 10.7x. 5 of the top 12 titles start \"The Entire History of\" or \"The Complete History of\"; 11 of the 12 are long videos.",
   "titlePatterns": [
-   "\"Why <place> has no <expected thing>\", e.g. \"Why the Philippines Has No Pyramids or Ancient Temples\"",
-   "\"The Entire History of <place> in N Minutes\"",
-   "\"How <ancient people> survived/slept <hardship>\"",
-   "Bold claim about myths or artifacts, e.g. \"...Turned Out to Be True\""
+   "\"The Entire History of <place> in N Minutes\" (5 of the top 12), e.g. \"The Entire History of Japan Explained in 15 Minutes (660 BC – 2026)\" (161.6x)",
+   "\"Why <place> Has No <expected thing>\", e.g. \"Why the Philippines Has No Pyramids or Ancient Temples\" (1287.1x)",
+   "\"How <ancient people> Survived <hardship>\", e.g. \"How Ancient Inuit Slept Safely Surrounded by Polar Bears\" (484.1x)",
+   "Artifact claim with a twist, e.g. \"The Sumerian Tablet That Says Cats Were Sent to Earth for One Purpose — And They Never Stopped\" (3179.3x)"
   ],
-  "updatedOn": "2026-11-07"
+  "updatedOn": "2026-12-06"
  },
  "geography-maps": {
   "summary": "Titles only; thumbnails could not be viewed today. Median top outlier rose from 7x to 10x since yesterday and the breakout rate from 69% to 72%. Some top entries are Hindi exam-prep channels, so read the numbers as provisional.",
@@ -160,14 +160,14 @@
   "updatedOn": "2026-11-30"
  },
  "archival-restoration": {
-  "summary": "Titles only; thumbnails could not be viewed today. 68% of 40 channels have a 5x video; typical best outlier is 10.7x. 10 of the top 12 videos come from channels under 100K subscribers and 2 of the 12 are Shorts.",
+  "summary": "Titles only; thumbnails not viewed. Score held at 90; channels with a 5x video fell from 64% to 61%, typical best outlier rose from 9.3x to 12.8x. Did You See? (34,700 subscribers) holds 3 of the top 12; 3 of the 12 are Shorts.",
   "titlePatterns": [
-   "\"<Event> (<year>) | HD Colorized Film & Photographs\", e.g. \"Franz Reichelt: The Fatal Eiffel Tower Parachute Jump (1912)\"",
-   "\"Life in <place> (<year>)\" with \"Rare Color Film\", e.g. \"Life in Florida (1941) Rare Color Film of Miami, Orlando and St. Augustine Before the War\"",
-   "\"Restored in Color\" or \"Restored in 4K\" tag, e.g. \"New York at Its Peak - Rare 1930s Footage | Restored in Color\"",
-   "Question hook about a first, e.g. \"The First F-Bomb Ever Recorded? | Hear the Original Audio from 1885\""
+   "\"<Subject>. Rare Footage Restored in Color\", e.g. \"Robert Wadlow: The Tallest Man Who Ever Lived. Rare Footage Restored in Color\" (399.4x)",
+   "\"The First <thing> Ever Recorded?\" plus an audio hook, e.g. \"The First F-Bomb Ever Recorded? | Hear the Original Audio from 1885\" (249.4x)",
+   "\"<Year>: <event> | Rare Footage Restored in 4K\", e.g. \"1918: The Last Battles of WWI | Rare Footage Restored in 4K\" (92.9x)",
+   "\"REAL <event> Footage From <year> (4K Color)\" Short, e.g. \"REAL Titanic Footage From 1912 (4K Color)\" (84x)"
   ],
-  "updatedOn": "2026-11-10"
+  "updatedOn": "2026-12-06"
  },
  "ev-green-tech": {
   "summary": "Titles only; thumbnails could not be viewed today. 82% of 40 channels have a 5x video; typical best outlier is 10.8x. 4 of the top 12 videos have Hindi or Hinglish titles, so English-language demand is less clear than the multiples suggest.",
@@ -541,14 +541,14 @@
   "updatedOn": "2026-11-28"
  },
  "history-documentary": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 82 (unchanged); 76% of 39 channels have a 5x video (65% yesterday), typical best outlier 9.7x (13.1x). Tareekh-kii-dastan (6,200 subscribers) holds 5 of the top 12; all 12 are long videos of 7 to 17 minutes.",
+  "summary": "Titles only; thumbnails not viewed. Score held at 82; channels with a 5x video fell from 76% to 66%, typical best outlier rose from 9.7x to 10x. Tareekh-kii-dastan (6,590 subscribers) holds 5 of the top 12; all 12 are long videos of 7 to 16 minutes.",
   "titlePatterns": [
-   "\"Life <N> Years Ago in <country> | <question>\", e.g. \"Life 40 Years Ago in Pakistan | Why Were People So Close?\" (696.2x)",
-   "\"Why Did <actor> <surprising outcome>?\", e.g. \"Why Did Hitler Leave Switzerland and Sweden Alone?\" (524x)",
-   "\"<Old mystery> Was Reanalyzed by AI\", e.g. \"The Voynich Manuscript Was Reanalyzed by AI - Nobody Expected the Findings\" (378.8x)",
-   "\"<Event>, <year> | Full Documentary\", e.g. \"The Famine Britain Ignored — 1876, India's Darkest Chapter | Full Documentary\" (88.5x)"
+   "\"Life <N> Years Ago in <country> | <question>\", e.g. \"Life 40 Years Ago in Pakistan | Why Were People So Close?\" (689.2x)",
+   "\"<Old mystery> Was Reanalyzed by AI\" (4 of the top 12), e.g. \"The Voynich Manuscript Was Reanalyzed by AI - Nobody Expected the Findings\" (658.5x)",
+   "\"Why Did <actor> <surprising outcome>?\", e.g. \"Why Did Hitler Leave Switzerland and Sweden Alone?\" (523.4x)",
+   "\"What Could <amount> Buy in <place> in <year>?\", e.g. \"What Could 1 Rupee Buy in Pakistan in 1960?\" (298.3x)"
   ],
-  "updatedOn": "2026-11-29"
+  "updatedOn": "2026-12-06"
  },
  "ai-tools": {
   "summary": "Titles only; thumbnails could not be viewed today. Score 88 (unchanged); 60% of 40 channels have a 5x video (68% yesterday), typical best outlier 8.9x (8.5x). 4 of the top 12 titles name Claude and 3 contain \"Make Money\". Futurepedia (775,000 subscribers) holds 3 of the 12.",
@@ -609,5 +609,25 @@
    "\"Economics of <a small business>\", e.g. \"Economics of a Turf\""
   ],
   "updatedOn": "2026-12-05"
+ },
+ "video-game-documentaries": {
+  "summary": "Titles only; thumbnails not viewed. First day of data: score 79, 50% of 36 channels have a 5x video, typical best outlier 6x, 83% under 100K subscribers. Mr Bunal Gaming (7,170 subscribers) holds 3 of the top 12; 4 of the 12 are not about games, so read it as provisional.",
+  "titlePatterns": [
+   "Hype question about a new game, e.g. \"Can Ebbtide Actually Live Up to the Hype?\" (71.3x)",
+   "\"How <game> Became <a phenomenon>\", e.g. \"How Stardew Valley Became a Gaming Phenomenon\" (209.4x)",
+   "\"Why Couldn't <console> Beat <rival>?\", e.g. \"Why Couldn't the Sega Saturn Beat the PlayStation?\" (33.4x)",
+   "Character backstory Short with a game hashtag, e.g. \"Who Was OGRE ? Ogre Complete Backstory #tekken\" (53.3x)"
+  ],
+  "updatedOn": "2026-12-06"
+ },
+ "sports-stories": {
+  "summary": "Titles only; thumbnails not viewed. First day of data: score 66, 41% of 37 channels have a 5x video, 95% under 100K subscribers; typical best outlier reads 0x, so treat it as provisional. Antor Shardar (503 subscribers) holds 5 of the top 12 on 97 to 259 views each.",
+  "titlePatterns": [
+   "\"The Remarkable Story of <athlete>\" Short (3 of the top 12), e.g. \"The Remarkable Story of Corliss Williamson #Shorts\"",
+   "\"<Wrestling angle> | Cornette Side of the Ring\", e.g. \"When CM Punk Broke WWE's Fourth Wall | Cornette Side of the Ring\" (398.9x)",
+   "Club name in capitals, colon, then a violent twist, e.g. \"RANGERS ICF: The Scottish Hooligan Firm That Challenged England's Most Notorious Crews\" (59.3x)",
+   "News-style headline ending \"What We Know\", e.g. \"'I was racing' - Woods shoots 77 on Tour comeback - What We Know #Shorts\""
+  ],
+  "updatedOn": "2026-12-06"
  }
 }
