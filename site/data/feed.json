@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-06",
+    "type": "new_niche",
+    "nicheId": "sports-stories",
+    "title": "New niche tracked: Sports stories and documentaries",
+    "text": "Narrated stories about athletes, matches, records and sporting scandals, built from photos, footage and graphics."
+  },
+  {
+    "date": "2026-12-06",
+    "type": "new_niche",
+    "nicheId": "video-game-documentaries",
+    "title": "New niche tracked: Video game documentaries",
+    "text": "Narrated histories of games, studios and gaming controversies, built from gameplay, screen captures and archive material."
+  },
+  {
+    "date": "2026-12-06",
+    "type": "breakout",
+    "videoId": "NjEV4yHOF-M",
+    "channelId": "UC9kSswOfk-HPLNY3GXjE9VA",
+    "nicheId": "archival-restoration",
+    "title": "Robert Wadlow: The Tallest Man Who Ever Lived. Rare Footage Restored in Color",
+    "text": "399.4x the channel's typical views"
+  },
+  {
+    "date": "2026-12-06",
+    "type": "breakout",
+    "videoId": "ab5epfRgNW0",
+    "channelId": "UClyMP1d117ZQ30565CtgbFg",
+    "nicheId": "hands-only-cooking",
+    "title": "Spicy Mutton #mukbang #food #eatingsounds #mgfoodandmukbang #eating #mukbanghor #eatingshow #foodie",
+    "text": "71.6x the channel's typical views"
+  },
+  {
+    "date": "2026-12-06",
+    "type": "breakout",
+    "videoId": "Dik_24mtl8Y",
+    "channelId": "UCqfRn9Q_bkuxcH5q8F91mcQ",
+    "nicheId": "video-game-documentaries",
+    "title": "Is Defilade AI Slop?  #Defilade #rts #gaming",
+    "text": "71.3x the channel's typical views"
+  },
+  {
+    "date": "2026-12-06",
+    "type": "breakout",
+    "videoId": "PebM72U6e_8",
+    "channelId": "UCqfRn9Q_bkuxcH5q8F91mcQ",
+    "nicheId": "video-game-documentaries",
+    "title": "I Played the Defilade Demo the Day It Dropped | Real Gameplay",
+    "text": "61.1x the channel's typical views"
+  },
+  {
+    "date": "2026-12-06",
+    "type": "breakout",
+    "videoId": "4snc247Ya5o",
+    "channelId": "UC20Xpp53_Q6yC2XopPGjNcQ",
+    "nicheId": "sports-stories",
+    "title": "RANGERS ICF: The Scottish Hooligan Firm That Challenged England's Most Notorious Crews",
+    "text": "59.3x the channel's typical views"
+  },
+  {
     "date": "2026-12-05",
     "type": "new_niche",
     "nicheId": "police-bodycam-breakdowns",
