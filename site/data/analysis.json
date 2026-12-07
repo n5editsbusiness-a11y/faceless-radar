@@ -1,14 +1,14 @@
 {
- "date": "2026-12-06",
- "headline": "Video game documentaries debut at 79; sports stories start at 66",
+ "date": "2026-12-07",
+ "headline": "Coding tutorials fall 8 points to 79 as breakout rate drops from 51% to 41%",
  "paragraphs": [
-  "Score moves since yesterday: tech explainers rose from 47 to 50 (breakout rate 29% to 31%); engineering (83 to 84) and travel guides (75 to 76) gained 1. Faceless channel how-to, cyber stories and disasters each slipped 1. Video game documentaries debut at 79 and sports stories at 66.",
-  "Breakouts: Did You See? (34,700 subscribers) shows 399.4x on \"Robert Wadlow: The Tallest Man Who Ever Lived. Rare Footage Restored in Color\" (1,372,659 views). Mr Bunal Gaming (7,170 subscribers) hit 71.3x on the Short \"Is Defilade AI Slop?\" (371,008 views).",
-  "Added niches: none. The web sources found were generic lists dated before this week, and the niches they name already exist here. Sports stories (37 channels) shows a 0x typical best outlier, so read its 66 as provisional. Thumbnails could not be viewed, so no tags were added."
+  "Score moves since yesterday: coding tutorials fell from 87 to 79 (breakout rate 51% to 41%). Hands-only crafts rose from 52 to 55. Hyper-casual mobile gameplay, cybersecurity tips, remote work and car explainers gained 2; travel guides and vintage album music lost 2.",
+  "Breakouts: Vaults of History (598 subscribers) shows 488.4x on \"What Rome Did to Slaves Who Tried to Escape\" (86,447 views). Switching Lives (1,060 subscribers) hit 58.5x on \"Your Life As A Hunger Games Victor - Part 1\" (84,970 views).",
+  "Added niches: none. The web sources found were generic lists, none dated this week. Thumbnails could not be viewed, so no video tags were added and 3 channels were judged from titles only. Fireplace ambience and crafts still show a 0x typical best outlier, so read their scores as provisional."
  ],
  "watch": [
-  "video-game-documentaries",
-  "tech-explainers",
-  "archival-restoration"
+  "coding-tutorials",
+  "hands-only-crafts",
+  "hyper-casual-mobile-gameplay"
  ]
 }

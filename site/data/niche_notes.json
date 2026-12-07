@@ -40,14 +40,14 @@
   "updatedOn": "2026-11-18"
  },
  "military-ww2": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 87 (unchanged); typical best outlier 20.1x (28.4x yesterday); 72% of 40 channels have a 5x video (69%). 9 of the top 12 titles name Germany, Germans, Hitler or Göring; WWII Desk (6,730 subscribers) holds 4.",
+  "summary": "Titles only; thumbnails not viewed. Score 87 (unchanged); 67% of 40 channels have a 5x video (69%); typical best outlier 22.3x (22.9x). 9 of the top 12 titles name Germany, German, Hitler or Göring; WWII Desk (6,750 subscribers) holds 5. All 12 are long videos.",
   "titlePatterns": [
-   "\"Why Germans Feared <army> — But Not <army>\", e.g. \"Why Germans Feared American Troops — But Not the British\" (5,330.9x)",
-   "\"They Asked <leader> <question>. He Was Astonished.\", e.g. \"They Asked Göring Why Germany Attacked America. He Was Astonished.\" (1,308x)",
-   "\"German POWs <event>. <reaction>\", e.g. \"German POWs Were Invited to a Thanksgiving Feast. They Thought It Was a Joke.\" (311.8x)",
-   "\"What <country> Quietly Did With <number> <weapon>\", e.g. \"What Finland Quietly Did With the 159 German Fighters It Kept Flying Until 1954\" (790.8x)"
+   "\"They Asked <leader> <question>. He Was Astonished.\", e.g. \"They Asked Göring Why Germany Attacked America. He Was Astonished.\" (1,304.4x)",
+   "\"German POWs <event>. <reaction>\", e.g. \"German POWs Were Invited to a Thanksgiving Feast. They Thought It Was a Joke.\" (311.3x)",
+   "\"What <country> Quietly Did With <number> <weapon>\", e.g. \"What Finland Quietly Did With the 159 German Fighters It Kept Flying Until 1954\" (812x)",
+   "\"<Weapon> Was a Failure. So Why Did <nation> Love It?\", e.g. \"The P-39 Airacobra Was a Failure. So Why Did the Soviets Love It?\" (215.5x)"
   ],
-  "updatedOn": "2026-11-29"
+  "updatedOn": "2026-12-07"
  },
  "animal-facts": {
   "summary": "Titles only; thumbnails could not be viewed today. 67% of 40 channels have a breakout, typical best outlier is 13x and 55% are small. 4 of the top 12 titles are Hindi or Urdu, so English-language demand may be thinner than it looks.",
@@ -150,14 +150,14 @@
   "updatedOn": "2026-12-04"
  },
  "hands-only-crafts": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 52 (47 yesterday); 26% of 39 channels have a 5x video (24%). All 12 top videos are Shorts, 5 from ไอทีย่อยง่าย (90 subscribers). 3 of the 12 are not crafts by title, so read the rate as noisy.",
+  "summary": "Titles only; thumbnails not viewed. Score 55 (52 yesterday); 30% of 39 channels have a 5x video (26%); typical best outlier 0x. All 12 top videos are Shorts; Micro Matic ASMR (158 subscribers) holds 4. 4 of the 12 are not crafts by title, so read the rate as noisy.",
   "titlePatterns": [
-   "\"<Verb>ing <material> into <result> 🧼🌿 #shorts #asmr\", e.g. \"Carving Sun-Dried Botanical Soap into Thin Ribbons\" (315.7x)",
-   "\"<Material A> vs. <Material B>\", e.g. \"Colored Ice Prisms vs. Sizzling Hot Slate Stone\" (303.1x)",
-   "Teaser in brackets, e.g. \"Splitting Glowing Raw Quartz Crystals 💎✨ (wait for the crack!)\" (290x)",
-   "\"Tiny <object> <machine> Is So Satisfying\", e.g. \"Tiny Éclair Filling & Mirror-Glazing Machine Is So Satisfying\" (319.4x)"
+   "\"Tiny <object> <machine> Is So Satisfying\" with #asmr, e.g. \"Tiny Éclair Filling & Mirror-Glazing Machine Is So Satisfying\" (279.8x)",
+   "\"<Verb>ing <material> into <result>\" with #asmr, e.g. \"Crushing Freeze-Dried Wild Berries into Velvet Dust 🫐🍓\" (293.3x)",
+   "\"<Material A> vs. <Material B>\", e.g. \"Colored Ice Prisms vs. Sizzling Hot Slate Stone 🧊🔥\" (265.3x)",
+   "\"<Craft> ASMR | No Voiceover\", e.g. \"Satisfying 3D Autumn Terracotta Pumpkin Pot Craft ASMR 🏺🍁 | No Voiceover\" (802.7x)"
   ],
-  "updatedOn": "2026-11-30"
+  "updatedOn": "2026-12-07"
  },
  "archival-restoration": {
   "summary": "Titles only; thumbnails not viewed. Score held at 90; channels with a 5x video fell from 64% to 61%, typical best outlier rose from 9.3x to 12.8x. Did You See? (34,700 subscribers) holds 3 of the top 12; 3 of the 12 are Shorts.",
@@ -239,14 +239,14 @@
   "updatedOn": "2026-12-05"
  },
  "coding-tutorials": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score rose from 78 to 87 and channels from 38 to 40; breakout rate 68% (71%), typical best outlier 5.9x (6.5x). Byte Without Bite has 3 of the top 12; the top video is a Telugu Python course at 153.8x.",
+  "summary": "Titles only; thumbnails not viewed. Score fell from 87 to 79; 41% of 40 channels have a 5x video (51%), typical best outlier 4.2x (5.6x). Amit Thinks (346,000 subscribers) holds 4 of the top 12 with install guides; 5 of the 12 titles carry 2026.",
   "titlePatterns": [
-   "\"Why AI Infrastructure Is Moving to Rust\"",
-   "\"RAG Explained: AI SKILL Every Developer Needs in 2026!\"",
-   "\"AI Roadmap for Beginners (2026): What to Learn First, and What to Skip\"",
-   "\"5 Advanced Backend Projects That Will Make You Stand Out | Project Ideas to Get Hired\""
+   "\"How to install <tool> on Windows 11 (Updated 2026)\", e.g. \"How to install VS Code on Windows 11 (Updated 2026)\" (49.1x)",
+   "\"<AI tool> tutorial 2026\" for beginners, e.g. \"The ONLY Grok Bot Tutorial You Need 2026 - How To Use Grok Bot For Beginners\" (47.3x)",
+   "\"<Paid tool> FREE in 2026? Full Setup - No Credit Card\", e.g. \"Claude Pro FREE in 2026? Full Setup - No Credit Card\" (163.2x)",
+   "\"Why <field> Is Moving to <technology>\", e.g. \"Why AI Infrastructure Is Moving to Rust\" (74.7x)"
   ],
-  "updatedOn": "2026-11-15"
+  "updatedOn": "2026-12-07"
  },
  "cybersecurity-tips": {
   "summary": "Titles only; thumbnails could not be viewed today. Score 64 (59 yesterday); 36% of 39 channels have a 5x video (31%); 79% of channels are small. The best top-12 title is 82.1x on 8,867 views. 6 of the top 12 are off-topic or not in English.",
@@ -337,14 +337,14 @@
   "updatedOn": "2026-11-29"
  },
  "fireplace-holiday-ambience": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 50 (52 yesterday); 26% of 38 channels have a 5x video (29%); typical best outlier 0x. 8 of the top 12 are 11 to 20 second Shorts from channels under 50 subscribers; the longest top video runs 187 minutes.",
+  "summary": "Titles only; thumbnails not viewed. Score 49 (50 yesterday); 28% of 37 channels have a 5x video (26%); typical best outlier 0x. The Resting Earth (26 subscribers) holds 9 of the top 12, all 10 to 20 second Shorts; the top video is a 70-minute autumn jazz video at 1,802x.",
   "titlePatterns": [
-   "\"Cozy Winter Cabin ❄️🔥 | Crackling Fireplace & Snowy Forest Ambience #Shorts\" (348x)",
-   "\"🌙 Midnight Winter Cabin 🔥 | Cozy Fireplace & Magical Snowfall ❄️ #Shorts\" (342x)",
-   "\"Mystical Blue Fire in an Enchanted Forest 🔥💙✨ #Shorts\" (313.7x)",
-   "\"[No Ads] Peaceful Rainy Night in Cozy Cabin 🌧️ Soft Piano & Fireplace for Deep Sleep\" (205.3x)"
+   "Short calm-nature line plus emoji, e.g. \"A Slow Day in Nature 🌿\" (862x), \"Peaceful Nature 🌿\" (324x)",
+   "\"<Scene> to Calm Your Mind\", e.g. \"Autumn Garden to Calm Your Mind 🍂\" (233.3x), \"Let the Ocean Calm Your Mind\" (175.3x)",
+   "\"<Mood> <genre> <season> <benefits>\", e.g. \"☕ Cozy Autumn Jazz 🍂 Smooth Melodies for Relaxation, Peace & a Quiet Afternoon\" (1,802x)",
+   "\"[No Ads] <Weather> in Cozy Cabin\" plus piano and fireplace, e.g. \"[No Ads] Peaceful Rainy Night in Cozy Cabin 🌧️ Soft Piano & Fireplace for Deep Sleep\" (200.2x, 187 minutes)"
   ],
-  "updatedOn": "2026-11-30"
+  "updatedOn": "2026-12-07"
  },
  "business-case-studies": {
   "summary": "Titles only; thumbnails could not be viewed today. Score 81 (79 yesterday), 49% of 40 channels have a 5x video (46%), typical best outlier 4.3x (3.7x). 8 of the top 12 are Shorts, 4 from Boring Makes Bank; 90% of channels are small. 2 of the 12 are not business stories.",
@@ -386,14 +386,14 @@
   "updatedOn": "2026-12-04"
  },
  "remote-work-digital-nomad": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 62 (66 yesterday); 32% of 40 channels have a 5x video (38%); typical best outlier 3.2x (3.7x); 78% are small. 5 of the top 12 are job or remote-work titles; 7 are TV, phone or storage tips or a bank ad.",
+  "summary": "Titles only; thumbnails not viewed. Score 60 (58 yesterday); 30% of 40 channels have a 5x video (28%); typical best outlier 2.7x (2.5x); 75% are small. 5 of the top 12 are job or remote-work titles; the rest are TV, lighting, storage or phone tips or a bank ad.",
   "titlePatterns": [
-   "\"<Task> Jobs for Students || <benefit> Using Your Mobile or Laptop\", e.g. \"Typing Jobs for Students || Earn Money by Typing Online Using Your Mobile or Laptop\"",
-   "\"<N> GENUINE Work from HOME job for everyone using MOBILE\", e.g. \"3 GENUINE Work from HOME job for everyone using MOBILE\"",
-   "\"Make money by TYPING | Work from home job for all | No experience needed\"",
-   "\"Quickly Change Careers With a Higher Salary\""
+   "\"Make money by TYPING | Work from home job for all | No experience needed\" (102.1x)",
+   "\"<N> GENUINE Work from HOME job for everyone using MOBILE\", e.g. \"3 GENUINE Work from HOME job for everyone using MOBILE\" (100.5x)",
+   "Brand plus year keyword stack, e.g. \"Jio JCA Online Apply 2026 | Jio Job 2026 | Jio Recruitment 2026 | ...\" (35.2x)",
+   "\"Quickly Change Careers With a Higher Salary\" (37.1x)"
   ],
-  "updatedOn": "2026-11-25"
+  "updatedOn": "2026-12-07"
  },
  "digital-minimalism": {
   "summary": "Titles only; thumbnails could not be viewed today. Score 72 (unchanged); 58% of 40 channels have a 5x video (53%); typical best outlier 6.6x (5.2x); 83% are small. Top title: 1,128.2x on 41,745 views at 171 subscribers. 4 of the top 12 have under 14,000 views.",
