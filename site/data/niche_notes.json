@@ -268,23 +268,24 @@
   "updatedOn": "2026-11-12"
  },
  "career-resume-tips": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 76 (78 yesterday); 50% of 39 channels have a 5x video (47%); typical best outlier 5.3x (4.2x). At least 5 of the top 12 are not about careers (AI video editing, a transition Short, video downloads).",
+  "summary": "Titles only; thumbnails not viewed. Score 76 (83 on Dec 8); breakout rate 54% (53%) across 39 channels; typical best outlier 6x (5.7x). 7 of the top 12 are not about careers: Claude and AI video-editing guides, two Shorts, a video-download tutorial.",
   "titlePatterns": [
-   "\"I Sent an AI to My Job Interview. So Did the Company.\"",
-   "\"My resume is the airline safety demo\" (a Short)",
-   "\"<Exam> Recruitment 2026 🔥 Apply Online | Eligibility | Syllabus | Exam Pattern\", e.g. \"RRB Pharmacist Recruitment 2026 🔥 Apply Online | Eligibility | Syllabus | Exam Pattern | Telugu\"",
-   "\"Fastest Way to Learn <skill> (Even If your Logic is WEAK)\", e.g. \"Fastest Way to Learn DSA (Even If your Logic is WEAK)\""
+   "\"Free <AI tool> <task>: <result> in Minutes (No <paid software>)\", e.g. \"Free Claude Video Editing: Edit Videos with AI in Minutes (No Premiere Pro)\" (187.9x)",
+   "\"<A> vs <B> | Which Is Better in 2026?\", e.g. \"AI Recruitment vs Human Recruitment | Which Is Better in 2026?\" (51.5x)",
+   "\"I Sent an AI to My Job Interview. So Did the Company.\" (49.7x, 7,061,797 views)",
+   "\"<Exam> Recruitment 2026 🔥 Apply Online | Eligibility | Syllabus | Exam Pattern\", e.g. \"RRB Pharmacist Recruitment 2026 ...\" (38.7x)"
   ],
-  "updatedOn": "2026-11-26"
+  "updatedOn": "2026-12-10"
  },
  "disasters": {
-  "summary": "Titles only; thumbnails could not be viewed today. Score 80 (78 yesterday); 44% of 40 channels have a 5x video; typical best outlier 3.4x (3.2x). Xtreme TV, DT Civil Core and Novera each have 2 of the top 12 videos; 4 are Shorts.",
+  "summary": "Titles only; thumbnails not viewed. Score 82 (78 on Dec 8); breakout rate 49% (43%); typical best outlier 3.9x (3.5x). 7 of the top 12 are not disaster stories: 2 engineering how-it-works Shorts, 3 Tamil-language technology titles, a chip-policy Short and a wildlife video.",
   "titlePatterns": [
-   "What Happened Before the <place> <aircraft> Crash?, e.g. \"What Happened Before the Florida Learjet Crash?\"",
-   "Massive <event> Chaos in <place>! <number> People Affected, e.g. \"Massive Flood Chaos in Thailand AGAIN! Bangkok Submerged, 700,000 People Affected\"",
-   "How-is-it-built question Short, e.g. \"How Is Concrete Poured Underwater?\""
+   "\"What Happened Before the <place> <aircraft> Crash?\", e.g. \"What Happened Before the Florida Learjet Crash?\" (618.4x)",
+   "\"Massive <event> Chaos in <place>! <place> Submerged, <number> People Affected\", e.g. the Thailand flood title (548.5x)",
+   "\"Inside the Hijacked <airline> Plane: What Actually Happened\", e.g. \"... Flydubai Plane ...\" (431.4x)",
+   "\"How Is <hard build task> Done?\" Short, e.g. \"How Is Concrete Poured Underwater?\" (799.4x)"
   ],
-  "updatedOn": "2026-11-28"
+  "updatedOn": "2026-12-10"
  },
  "ai-animated-stories": {
   "summary": "Titles only; thumbnails could not be viewed today. 66% of 39 channels have a 5x video (74% yesterday), the largest drop of any niche; score steady at 86, typical best outlier 10.8x. 3 of the top 12 are Shorts; many titles are kids' moral stories, some in Hindi.",
@@ -416,14 +417,14 @@
   "updatedOn": "2026-11-25"
  },
  "horror-stories": {
-  "summary": "Titles only; thumbnails could not be viewed today. Breakout rate fell from 57% to 48%, typical best outlier from 5.5x to 4.8x; score 75 (77). 7 of the top 12 titles are in Hindi or Hinglish, so English demand looks thinner. One \"2dghibli style\" title has 9,831,575 views.",
+  "summary": "Titles only; thumbnails not viewed. Score 73 (77 on Dec 8); breakout rate 45% (50%); typical best outlier 4.4x (5x). 5 of the top 12 titles are in Hindi, Hinglish or Telugu and 3 say \"2D Ghibli Style\". THE LAST STOP (a TORVÆL short film) leads at 424.6x.",
   "titlePatterns": [
-   "\"<era> <setting> | <ghost> mystery | 2dghibli style\", e.g. \"90s summer vacation ... rooftop ghost mystery | 2dghibli style\"",
-   "\"<Place> Me Dikha Real Bhoot\" with hashtags on a Short, e.g. \"Hospital Me Dikha Real Bhoot 💀 Khooni Monday story #horror #ghoststory\"",
-   "\"MrBallen on the <place>\", e.g. \"MrBallen on the Headless Valley\"",
-   "\"<TITLE> | A <studio> Short Film\", e.g. \"THE LAST STOP | A TORVÆL Short Film\""
+   "\"<TITLE> | A <studio> Short Film\", e.g. \"THE LAST STOP | A TORVÆL Short Film\" (424.6x)",
+   "\"<Era> <memory> | 2D Ghibli Style\", e.g. \"90s Summer Vacation ❤️ | 2D Ghibli Style\" (33.2x)",
+   "\"<Place> Me Dikha Real Bhoot\" Short with hashtags, e.g. \"Hospital Me Dikha Real Bhoot 💀 Khooni Monday story #horror\" (177.7x)",
+   "\"<Survival premise>: <N> Days Locked Inside a <place>\", e.g. \"Zombie Outbreak: 30 Days Locked Inside a Supermarket\" (48.9x)"
   ],
-  "updatedOn": "2026-11-19"
+  "updatedOn": "2026-12-10"
  },
  "reddit-stories": {
   "summary": "Titles only; thumbnails could not be viewed today. Breakout rate fell from 61% to 55%, typical best outlier from 7x to 6.6x; score 88 (89), 39 channels (40). Amelia Revenge Stories and Tales of Revenge hold 5 of the top 12; 2 are Just For Laughs comedy clips, not Reddit stories.",
@@ -611,14 +612,14 @@
   "updatedOn": "2026-12-05"
  },
  "video-game-documentaries": {
-  "summary": "Titles only; thumbnails not viewed. First day of data: score 79, 50% of 36 channels have a 5x video, typical best outlier 6x, 83% under 100K subscribers. Mr Bunal Gaming (7,170 subscribers) holds 3 of the top 12; 4 of the 12 are not about games, so read it as provisional.",
+  "summary": "Titles only; thumbnails not viewed. Score 76 (79 on Dec 8); breakout rate 47% (50%) across 38 channels (36); typical best outlier 4.5x (6x); 79% under 100K subscribers. 4 of the top 12 are not about games (billionaire history, trains, AI ASMR how-to, an Eagles Short).",
   "titlePatterns": [
    "Hype question about a new game, e.g. \"Can Ebbtide Actually Live Up to the Hype?\" (71.3x)",
-   "\"How <game> Became <a phenomenon>\", e.g. \"How Stardew Valley Became a Gaming Phenomenon\" (209.4x)",
-   "\"Why Couldn't <console> Beat <rival>?\", e.g. \"Why Couldn't the Sega Saturn Beat the PlayStation?\" (33.4x)",
-   "Character backstory Short with a game hashtag, e.g. \"Who Was OGRE ? Ogre Complete Backstory #tekken\" (53.3x)"
+   "\"How <game> Became a Gaming Phenomenon\", e.g. \"How Stardew Valley Became a Gaming Phenomenon\" (209.4x)",
+   "\"Why Couldn't the <console> Beat the <rival>?\", e.g. \"Why Couldn't the Sega Saturn Beat the PlayStation?\" (33.4x)",
+   "\"I Played the <game> Demo the Day It Dropped | Real Gameplay\", e.g. the Defilade demo video (61.1x)"
   ],
-  "updatedOn": "2026-12-06"
+  "updatedOn": "2026-12-10"
  },
  "sports-stories": {
   "summary": "Titles only; thumbnails not viewed. First day of data: score 66, 41% of 37 channels have a 5x video, 95% under 100K subscribers; typical best outlier reads 0x, so treat it as provisional. Antor Shardar (503 subscribers) holds 5 of the top 12 on 97 to 259 views each.",
@@ -629,5 +630,15 @@
    "News-style headline ending \"What We Know\", e.g. \"'I was racing' - Woods shoots 77 on Tour comeback - What We Know #Shorts\""
   ],
   "updatedOn": "2026-12-06"
+ },
+ "internet-mysteries": {
+  "summary": "Titles only; thumbnails not viewed. Score 81 (87 on Dec 8); breakout rate 42% (49%) across 40 channels; typical best outlier 4.1x (4.5x). 7 of the top 12 are long videos of about 8 to 12 minutes; 3 are giveaway Shorts (stationery, pencil pouch, squishy), not mysteries.",
+  "titlePatterns": [
+   "\"<Hook> | The <Name> Mystery\", e.g. \"The Most Bizarre Creator on the Internet | The AlanTutorial Mystery\" (324.2x)",
+   "\"It Took the Internet 9 Months to Find This:\" (90.8x)",
+   "\"<Number> Creepy Internet Videos With Strange Backstories\" (59.8x)",
+   "\"The Creepy Mystery Behind This Viral AI Video\" (54.2x)"
+  ],
+  "updatedOn": "2026-12-10"
  }
 }
