@@ -147,57 +147,57 @@
     },
     "true-crime": {
       "opportunity": 84,
-      "breakoutRate": 0.62,
+      "breakoutRate": 0.59,
       "channels": 40,
-      "medianTopOutlier": 9.3
+      "medianTopOutlier": 7.5
     },
     "horror-stories": {
-      "opportunity": 73,
-      "breakoutRate": 0.45,
+      "opportunity": 69,
+      "breakoutRate": 0.39,
       "channels": 40,
-      "medianTopOutlier": 4.3
+      "medianTopOutlier": 3.8
     },
     "internet-mysteries": {
-      "opportunity": 81,
-      "breakoutRate": 0.42,
+      "opportunity": 73,
+      "breakoutRate": 0.31,
       "channels": 40,
-      "medianTopOutlier": 4.1
+      "medianTopOutlier": 3.9
     },
     "reddit-stories": {
       "opportunity": 87,
       "breakoutRate": 0.49,
       "channels": 40,
-      "medianTopOutlier": 4.8
+      "medianTopOutlier": 4.7
     },
     "ai-animated-stories": {
       "opportunity": 86,
-      "breakoutRate": 0.51,
+      "breakoutRate": 0.58,
       "channels": 40,
-      "medianTopOutlier": 5.1
+      "medianTopOutlier": 6.3
     },
     "unsolved-mysteries": {
       "opportunity": 85,
-      "breakoutRate": 0.54,
+      "breakoutRate": 0.62,
       "channels": 40,
-      "medianTopOutlier": 5.8
+      "medianTopOutlier": 6.2
     },
     "disasters": {
-      "opportunity": 82,
+      "opportunity": 83,
       "breakoutRate": 0.49,
       "channels": 40,
       "medianTopOutlier": 4.6
     },
     "space-astronomy": {
-      "opportunity": 84,
-      "breakoutRate": 0.62,
-      "channels": 40,
-      "medianTopOutlier": 7.4
+      "opportunity": 83,
+      "breakoutRate": 0.55,
+      "channels": 39,
+      "medianTopOutlier": 5.9
     },
     "science-explainers": {
       "opportunity": 84,
-      "breakoutRate": 0.62,
+      "breakoutRate": 0.65,
       "channels": 39,
-      "medianTopOutlier": 8.6
+      "medianTopOutlier": 9
     },
     "psychology": {
       "opportunity": 87,
@@ -237,9 +237,9 @@
     },
     "aviation": {
       "opportunity": 85,
-      "breakoutRate": 0.64,
+      "breakoutRate": 0.62,
       "channels": 40,
-      "medianTopOutlier": 16.3
+      "medianTopOutlier": 12.7
     },
     "motivation": {
       "opportunity": 86,
@@ -267,15 +267,15 @@
     },
     "top-10-facts": {
       "opportunity": 86,
-      "breakoutRate": 0.67,
+      "breakoutRate": 0.69,
       "channels": 40,
-      "medianTopOutlier": 8.3
+      "medianTopOutlier": 8.6
     },
     "gaming-lore": {
-      "opportunity": 75,
-      "breakoutRate": 0.47,
+      "opportunity": 77,
+      "breakoutRate": 0.5,
       "channels": 39,
-      "medianTopOutlier": 4.7
+      "medianTopOutlier": 4.9
     },
     "ev-green-tech": {
       "opportunity": 87,
@@ -332,16 +332,16 @@
       "medianTopOutlier": 9.9
     },
     "cybersecurity-tips": {
-      "opportunity": 53,
+      "opportunity": 54,
       "breakoutRate": 0.29,
       "channels": 38,
       "medianTopOutlier": 0
     },
     "smart-home-reviews": {
       "opportunity": 84,
-      "breakoutRate": 0.73,
+      "breakoutRate": 0.65,
       "channels": 40,
-      "medianTopOutlier": 11.1
+      "medianTopOutlier": 10.2
     },
     "career-resume-tips": {
       "opportunity": 75,
@@ -362,7 +362,7 @@
       "medianTopOutlier": 0
     },
     "prediction-markets-explained": {
-      "opportunity": 70,
+      "opportunity": 63,
       "breakoutRate": 0.41,
       "channels": 40,
       "medianTopOutlier": 2.6
@@ -389,13 +389,13 @@
       "opportunity": 45,
       "breakoutRate": 0.26,
       "channels": 40,
-      "medianTopOutlier": 1.8
+      "medianTopOutlier": 1.7
     },
     "remote-work-digital-nomad": {
       "opportunity": 60,
       "breakoutRate": 0.31,
       "channels": 37,
-      "medianTopOutlier": 2
+      "medianTopOutlier": 2.1
     },
     "digital-minimalism": {
       "opportunity": 79,
@@ -407,7 +407,7 @@
       "opportunity": 88,
       "breakoutRate": 0.76,
       "channels": 40,
-      "medianTopOutlier": 15.7
+      "medianTopOutlier": 15.6
     },
     "sci-fi-stories": {
       "opportunity": 90,
@@ -428,16 +428,16 @@
       "medianTopOutlier": 6.8
     },
     "pet-care-guides": {
-      "opportunity": 48,
-      "breakoutRate": 0.3,
+      "opportunity": 55,
+      "breakoutRate": 0.32,
       "channels": 40,
       "medianTopOutlier": 0
     },
     "food-explainers": {
-      "opportunity": 74,
-      "breakoutRate": 0.43,
+      "opportunity": 76,
+      "breakoutRate": 0.42,
       "channels": 40,
-      "medianTopOutlier": 0
+      "medianTopOutlier": 1.4
     },
     "language-learning-shorts": {
       "opportunity": 37,
@@ -458,14 +458,14 @@
       "medianTopOutlier": 22.6
     },
     "sports-stories": {
-      "opportunity": 67,
-      "breakoutRate": 0.38,
-      "channels": 39,
+      "opportunity": 66,
+      "breakoutRate": 0.37,
+      "channels": 40,
       "medianTopOutlier": 0
     },
     "video-game-documentaries": {
-      "opportunity": 68,
-      "breakoutRate": 0.38,
+      "opportunity": 70,
+      "breakoutRate": 0.4,
       "channels": 40,
       "medianTopOutlier": 4
     }
